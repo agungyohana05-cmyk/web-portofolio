@@ -128,6 +128,8 @@
   .entry .org{color:var(--mut);font-size:15px;margin-top:2px}
   .entry .yel{color:var(--yellow);font-size:15px;margin-top:4px}
   .entry p{color:var(--text);font-size:15.5px;margin-top:10px}
+  /* justified body paragraphs (owner's choice); hyphenation keeps word gaps even on narrow screens */
+  .job p,.bio p,.entry p{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
   .awards{margin-top:72px}
   .awards ol{list-style:none;counter-reset:a;display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
   .awards li{counter-increment:a;display:grid;grid-template-columns:40px 1fr;padding:18px 0;border-top:1px solid rgba(175,194,224,.25);color:var(--text);font-size:16px}
