@@ -1,427 +1,397 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#00296B">
-<meta name="description" content="Filmmaker & Designer — I Gede Agung Yohana Dharma. Video production, directing, graphic design.">
+<meta name="description" content="I Gede Agung Yohana Dharma, filmmaker, designer, and AI video editor based in Bali. Film, video production, and graphic design portfolio.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="I Gede Agung Yohana Dharma — Filmmaker & Designer">
-<meta property="og:description" content="Multidisciplinary film and digital content producer. Portfolio, achievements, and experience.">
+<meta property="og:title" content="I Gede Agung Yohana Dharma | Filmmaker & Designer">
+<meta property="og:description" content="Film, video production, AI video editing, and graphic design portfolio.">
 <meta property="og:image" content="https://agungyohana05-cmyk.github.io/web-portofolio/assets/pas-foto.jpg">
 <meta property="og:url" content="https://agungyohana05-cmyk.github.io/web-portofolio/">
 <meta name="twitter:card" content="summary_large_image">
-<title>I Gede Agung Yohana Dharma — Filmmaker & Designer</title>
-<link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="%2300296B"/><text y=".9em" font-size="70" fill="%23F0D000">Y</text></svg>'>
+<title>I Gede Agung Yohana Dharma | Filmmaker & Designer</title>
+<link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="%2300296B"/><text x="50" y="72" font-size="64" text-anchor="middle" font-family="Georgia" fill="%23F0D000">Y</text></svg>'>
 <style>
+  /*
+    Palette: navy + deep navy carry the existing brand; yellow is the single accent,
+    used only for focal points (name highlight, current role, primary actions).
+    Paper is the one light surface, so the experience timeline reads as a document.
+    Serif (Georgia) for headings keeps the editorial, film-credit voice of the old site.
+    Motif: viewfinder corner marks, borrowed from a camera frame, on the portrait and section numbers.
+  */
   :root{
-    --navy:#00296B; --navy2:#003A8C; --blue:#00509D; --yellow:#F0D000;
-    --ink:#0B1430; --paper:#F5F1E6; --mut:#AFC2E0;
-    --serif:"Georgia","Times New Roman",serif;
-    --sans:"Inter","Helvetica Neue",Arial,sans-serif;
+    --navy:#00296B; --deep:#001F52; --yellow:#F0D000;
+    --ink:#0B1430; --paper:#F5F1E6; --paper-mut:#4A5878;
+    --mut:#AFC2E0; --text:#E6EDFA;
+    --serif:Georgia,"Times New Roman",serif;
+    --sans:"Helvetica Neue",Helvetica,Arial,sans-serif;
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
+  html{scroll-behavior:smooth;scroll-padding-top:72px}
   body{font-family:var(--sans);background:var(--navy);color:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
-  img{display:block;max-width:100%}
-  a{color:inherit;text-decoration:none}
-  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+  img{display:block;max-width:100%;height:auto}
+  a{color:inherit}
+  a,button,summary,[role="button"]{cursor:pointer}
+  :focus-visible{outline:3px solid var(--yellow);outline-offset:3px;border-radius:2px}
+  .paper :focus-visible,.contact :focus-visible{outline-color:var(--ink)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  .skip{position:absolute;left:-999px;top:8px;background:var(--yellow);color:var(--ink);padding:10px 16px;z-index:200;font-weight:700}
+  .skip:focus{left:8px}
 
   /* NAV */
-  header{position:fixed;inset:0 0 auto;z-index:60;background:rgba(0,41,107,.86);backdrop-filter:blur(12px);border-bottom:1px solid rgba(240,208,0,.25)}
-  nav{display:flex;align-items:center;gap:8px;height:64px}
-  .brand{font-family:var(--serif);font-weight:700;font-size:22px;letter-spacing:.5px}
-  .brand b{color:var(--yellow)}
-  nav .links{margin-left:auto;display:flex;gap:22px;font-size:13px;letter-spacing:1.6px;text-transform:uppercase}
-  nav .links a{padding:6px 2px;border-bottom:2px solid transparent;font-weight:600}
-  nav .links a:hover{border-color:var(--yellow);color:var(--yellow)}
-  .burger{display:none;margin-left:auto;background:none;border:0;color:#fff;font-size:22px;cursor:pointer}
+  header{position:fixed;inset:0 0 auto;z-index:60;background:var(--navy);border-bottom:1px solid rgba(240,208,0,.3)}
+  nav{display:flex;align-items:center;height:64px}
+  .brand{font-family:var(--serif);font-weight:700;font-size:21px;text-decoration:none}
+  .brand span{color:var(--yellow)}
+  .links{margin-left:auto;display:flex;gap:28px;font-size:15px}
+  .links a{text-decoration:none;padding:10px 0;border-bottom:2px solid transparent}
+  .links a:hover{color:var(--yellow);border-color:var(--yellow)}
+  .burger{display:none;margin-left:auto;background:none;border:1px solid rgba(255,255,255,.4);color:#fff;font-size:15px;padding:10px 14px;border-radius:4px;min-height:44px}
+  .burger:hover{border-color:var(--yellow);color:var(--yellow)}
 
   /* HERO */
-  .hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;padding:120px 0 60px}
-  .hero .deco{position:absolute;pointer-events:none}
-  .deco-r{width:340px;height:340px;border:54px solid var(--yellow);transform:rotate(18deg);right:-90px;top:14%;opacity:.9}
-  .deco-b{width:200px;height:200px;border:44px solid rgba(255,255,255,.12);transform:rotate(-14deg);left:8%;bottom:8%}
-  .deco-l{width:16px;height:16px;background:var(--yellow);right:22%;bottom:20%}
-  .deco-x{width:10px;height:10px;background:var(--blue);left:42%;top:16%}
-  .hero .kick{color:var(--yellow);letter-spacing:4px;text-transform:uppercase;font-size:12px;font-weight:700}
-  .hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(44px,9vw,96px);line-height:1;margin:18px 0 8px}
-  .hero h1 .yel{color:var(--yellow)}
-  .hero .role{font-size:clamp(16px,2.4vw,22px);color:#E6EDFA;letter-spacing:1px;text-transform:uppercase;font-weight:600}
-  .hero p{max-width:560px;color:var(--mut);margin:22px 0 30px;font-size:16px}
-  .cta{display:inline-flex;gap:10px;align-items:center;background:var(--yellow);color:var(--ink);font-weight:800;padding:15px 28px;border-radius:6px;font-size:14px;letter-spacing:1px;text-transform:uppercase}
-  .cta:hover{transform:translateY(-2px)}
-  .hero .chips{display:flex;gap:10px;margin-top:26px}
-  .chip{border:1px solid rgba(240,208,0,.55);color:var(--yellow);padding:8px 18px;border-radius:99px;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+  .hero{padding:132px 0 88px}
+  .hero .wrap{display:grid;grid-template-columns:1.35fr .65fr;gap:56px;align-items:center}
+  .hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(40px,7vw,80px);line-height:1.02;letter-spacing:-.5px}
+  .hero h1 em{font-style:normal;color:var(--yellow)}
+  .hero .role{margin-top:18px;font-size:clamp(18px,2.2vw,22px);color:var(--text)}
+  .hero .tag{margin-top:18px;max-width:540px;color:var(--mut);font-size:17px}
+  .hero .meta{margin-top:10px;color:var(--mut);font-size:15px}
+  .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+  .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:4px;font-weight:700;font-size:15px;text-decoration:none;border:2px solid var(--yellow);transition:background .15s,color .15s}
+  .btn.solid{background:var(--yellow);color:var(--ink)}
+  .btn.solid:hover{background:#fff;border-color:#fff}
+  .btn.line{color:var(--yellow)}
+  .btn.line:hover{background:var(--yellow);color:var(--ink)}
+  .btn:active{transform:translateY(1px)}
 
-  /* MARQUEE */
-  .band{background:var(--yellow);color:var(--ink);overflow:hidden;padding:14px 0;font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:15px;white-space:nowrap}
-  .band span{margin-right:40px}
+  /* viewfinder motif */
+  .vf{position:relative;padding:14px}
+  .vf::before,.vf::after,.vf i::before,.vf i::after{content:"";position:absolute;width:28px;height:28px;border:0 solid var(--yellow)}
+  .vf::before{left:0;top:0;border-left-width:3px;border-top-width:3px}
+  .vf::after{right:0;top:0;border-right-width:3px;border-top-width:3px}
+  .vf i::before{left:0;bottom:0;border-left-width:3px;border-bottom-width:3px}
+  .vf i::after{right:0;bottom:0;border-right-width:3px;border-bottom-width:3px}
+  .portrait img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:2px}
+  .portrait figcaption{margin-top:10px;font-size:13px;color:var(--mut);text-align:right}
 
-  /* SECTIONS */
+  /* SECTION HEADINGS */
   section{padding:96px 0}
-  .k{color:var(--yellow);letter-spacing:4px;text-transform:uppercase;font-size:12px;font-weight:700}
-  h2.sec{font-family:var(--serif);font-size:clamp(30px,5vw,48px);margin:12px 0 8px;line-height:1.1}
-  .sub{color:var(--mut);max-width:620px;font-size:15px;margin-bottom:40px}
-  .cols{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:start}
-  .tentang p{color:#E6EDFA;font-size:17px;margin-bottom:14px}
-  .stat{display:flex;gap:26px;margin-top:26px;flex-wrap:wrap}
-  .stat b{font-family:var(--serif);font-size:38px;color:var(--yellow);display:block}
-  .stat span{font-size:12px;color:var(--mut);letter-spacing:1px;text-transform:uppercase}
-  ul.skill{list-style:none;display:grid;gap:10px}
-  ul.skill li{display:flex;align-items:center;gap:10px;background:rgba(0,80,157,.35);border:1px solid rgba(240,208,0,.18);padding:12px 16px;border-radius:8px;font-size:14px}
-  ul.skill li::before{content:"";width:8px;height:8px;background:var(--yellow)}
+  .head{display:flex;align-items:baseline;gap:18px;margin-bottom:40px;flex-wrap:wrap}
+  .num{font-family:var(--serif);color:var(--yellow);font-size:20px}
+  .paper .num{color:var(--navy)}
+  h2{font-family:var(--serif);font-size:clamp(32px,4.6vw,48px);line-height:1.1}
+  .head p{flex:0 0 100%;color:var(--mut);font-size:16px}
+  h3{font-size:19px;line-height:1.35}
 
-  /* PAS FOTO */
-  .foto{width:min(240px,100%);aspect-ratio:3/4;object-fit:cover;border:3px solid var(--yellow);border-radius:12px;box-shadow:0 18px 50px rgba(0,0,0,.4);margin-bottom:30px}
+  /* WORK */
+  .work{background:var(--deep)}
+  .tabs{display:flex;gap:8px;margin-bottom:28px;flex-wrap:wrap}
+  .tab{background:transparent;border:1px solid rgba(240,208,0,.6);color:var(--yellow);min-height:44px;padding:0 20px;border-radius:4px;font-weight:700;font-size:15px}
+  .tab:hover{background:rgba(240,208,0,.12)}
+  .tab[aria-selected="true"]{background:var(--yellow);color:var(--ink);border-color:var(--yellow)}
+  .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:20px}
+  /* artboards carry their own text, so they are shown uncropped; the first project runs full width as the focal piece */
+  .card{grid-column:span 6;display:block;width:100%;text-align:left;background:none;border:0;color:#fff;padding:0;font:inherit}
+  .card.lead{grid-column:span 12}
+  .card .frame{overflow:hidden;border-radius:3px;background:var(--navy)}
+  .card img{width:100%;aspect-ratio:1400/990;object-fit:cover;transition:transform .35s}
+  .card:hover img{transform:scale(1.03)}
+  .card .cap{padding:12px 2px 0}
+  .card .cap b{display:block;font-size:16px}
+  .card .cap span{color:var(--mut);font-size:14px}
+  .card:hover .cap b{color:var(--yellow)}
 
-  /* KARYA tabs */
-  .tabs{display:flex;gap:10px;margin-bottom:34px;flex-wrap:wrap}
-  .tab{background:transparent;border:1px solid rgba(240,208,0,.45);color:var(--yellow);padding:11px 24px;border-radius:99px;font-weight:700;font-size:13px;letter-spacing:1px;text-transform:uppercase;cursor:pointer}
-  .tab.on{background:var(--yellow);color:var(--ink);border-color:var(--yellow)}
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px}
-  .card{position:relative;background:var(--navy2);border-radius:10px;overflow:hidden;cursor:zoom-in;border:1px solid rgba(255,255,255,.08)}
-  .card img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:.35s}
-  .card:hover img{transform:scale(1.05)}
-  .card .info{position:absolute;inset:auto 0 0;padding:34px 16px 14px;background:linear-gradient(transparent,rgba(4,12,35,.9))}
-  .card .info b{font-size:15px}
-  .card .info span{display:block;color:var(--yellow);font-size:11px;letter-spacing:1.4px;text-transform:uppercase;font-weight:700}
+  /* EXPERIENCE (paper) */
+  .paper{background:var(--paper);color:var(--ink)}
+  .paper .head p{color:var(--paper-mut)}
+  .job{display:grid;grid-template-columns:200px 1fr;gap:32px;padding:32px 0;border-top:1px solid rgba(0,41,107,.18)}
+  .job:last-child{border-bottom:1px solid rgba(0,41,107,.18)}
+  .job .when{font-size:15px;color:var(--paper-mut)}
+  .job .when b{display:block;color:var(--navy);font-size:16px}
+  .job h3{color:var(--navy)}
+  .job .org{color:var(--paper-mut);font-size:15px;margin-top:2px}
+  .job p{margin-top:12px;max-width:70ch;font-size:16px}
+  .now{display:inline-block;margin-left:10px;background:var(--navy);color:var(--yellow);font-size:13px;font-weight:700;padding:2px 8px;border-radius:3px;vertical-align:2px}
 
-  /* KONTAK */
-  section.kontak{background:linear-gradient(180deg,var(--navy),var(--navy2))}
-  .kbtns{display:flex;gap:14px;flex-wrap:wrap}
-  .kbtn{display:inline-flex;gap:10px;align-items:center;background:var(--yellow);color:var(--ink);font-weight:800;padding:15px 26px;border-radius:6px;font-size:14px}
-  .kbtn.gh{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35)}
-  .kbtn:hover{transform:translateY(-2px)}
+  /* ABOUT + BACKGROUND */
+  .about .cols{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:start}
+  .bio p{color:var(--text);font-size:18px;margin-bottom:16px;max-width:62ch}
+  .stats{display:grid;gap:24px;padding-left:28px;border-left:3px solid var(--yellow)}
+  .stats b{display:block;font-family:var(--serif);font-size:44px;line-height:1;color:var(--yellow)}
+  .stats span{color:var(--mut);font-size:15px}
+  .bg{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:72px}
+  .bg h3.sub{font-family:var(--serif);font-size:26px;margin-bottom:8px}
+  .entry{padding:22px 0;border-top:1px solid rgba(175,194,224,.25)}
+  .entry .org{color:var(--mut);font-size:15px;margin-top:2px}
+  .entry .yel{color:var(--yellow);font-size:15px;margin-top:4px}
+  .entry p{color:var(--text);font-size:15.5px;margin-top:10px}
+  .awards{margin-top:72px}
+  .awards ol{list-style:none;counter-reset:a;display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+  .awards li{counter-increment:a;display:grid;grid-template-columns:40px 1fr;padding:18px 0;border-top:1px solid rgba(175,194,224,.25);color:var(--text);font-size:16px}
+  .awards li::before{content:counter(a,decimal-leading-zero);font-family:var(--serif);color:var(--yellow)}
 
-  footer{border-top:1px solid rgba(240,208,0,.25);padding:26px 0;text-align:center;color:var(--mut);font-size:12.5px}
-  footer b{color:var(--yellow)}
+  /* SKILLS */
+  .skills{background:var(--deep)}
+  .srow{display:grid;grid-template-columns:200px 1fr;gap:32px;padding:20px 0;border-top:1px solid rgba(175,194,224,.25)}
+  .srow h3{font-family:var(--serif);font-weight:400;color:var(--yellow);font-size:20px}
+  .srow ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 24px;font-size:16px;color:var(--text)}
+
+  /* CONTACT */
+  .contact{background:var(--yellow);color:var(--ink)}
+  .contact h2{max-width:760px}
+  .contact .lede{margin-top:16px;font-size:18px;max-width:560px}
+  .mail{display:inline-block;margin-top:28px;font-family:var(--serif);font-size:clamp(22px,3.6vw,36px);color:var(--ink);text-underline-offset:6px;text-decoration-thickness:2px;word-break:break-all}
+  .mail:hover{color:var(--navy)}
+  .contact .actions .btn{border-color:var(--ink);color:var(--ink)}
+  .contact .actions .btn.solid{background:var(--ink);color:var(--yellow)}
+  .contact .actions .btn.solid:hover{background:var(--navy);border-color:var(--navy)}
+  .contact .actions .btn.line:hover{background:var(--ink);color:var(--yellow)}
+
+  footer{background:var(--navy);padding:28px 0;color:var(--mut);font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  footer a{color:var(--mut)}
+  footer a:hover{color:var(--yellow)}
+
+  /* STATES */
+  .state{padding:24px 0;color:var(--mut);font-size:16px}
+  .state button{margin-left:8px;background:none;border:1px solid currentColor;color:inherit;min-height:44px;padding:0 14px;border-radius:4px}
+  .state.err{color:#fff}
+  .paper .state{color:var(--paper-mut)}
+  .grid .state{grid-column:1/-1}
 
   /* LIGHTBOX */
-  .lb{position:fixed;inset:0;background:rgba(4,10,28,.94);z-index:100;display:none;align-items:center;justify-content:center;padding:26px}
+  .lb{position:fixed;inset:0;background:rgba(0,14,38,.96);z-index:100;display:none;align-items:center;justify-content:center;padding:72px 80px 96px}
   .lb.on{display:flex}
-  .lb img{max-width:92vw;max-height:80vh;border-radius:8px}
-  .lb .cap{position:absolute;left:0;right:0;bottom:26px;text-align:center;color:var(--mut);font-size:13px}
-  .lb .cap b{color:#fff}
-  .lb .nav{position:absolute;top:50%;transform:translateY(-50%);background:none;border:1px solid rgba(255,255,255,.3);color:#fff;width:52px;height:52px;border-radius:50%;font-size:22px;cursor:pointer}
-  .lb .nav:hover{background:var(--yellow);color:var(--ink)}
-  .lb .prev{left:18px}.lb .next{right:18px}
-  .lb .x{position:absolute;top:18px;right:22px;background:none;border:0;color:#fff;font-size:30px;cursor:pointer;z-index:101}
+  .lb img{max-width:100%;max-height:100%;width:auto;border-radius:2px}
+  .lb .lcap{position:absolute;left:24px;right:24px;bottom:28px;text-align:center;color:var(--mut);font-size:15px}
+  .lb .lcap b{color:#fff}
+  .lb button{position:absolute;background:var(--deep);border:1px solid rgba(255,255,255,.4);color:#fff;width:48px;height:48px;border-radius:4px;font-size:22px;line-height:1}
+  .lb button:hover{background:var(--yellow);color:var(--ink);border-color:var(--yellow)}
+  .lb .prev{left:18px;top:50%;transform:translateY(-50%)}
+  .lb .next{right:18px;top:50%;transform:translateY(-50%)}
+  .lb .x{top:16px;right:18px}
 
-  .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(150%);background:var(--yellow);color:var(--ink);font-weight:700;padding:12px 22px;border-radius:8px;z-index:90;transition:.3s;font-size:13px}
-  .toast.on{transform:translateX(-50%) translateY(0)}
-
-  .reveal{opacity:0;transform:translateY(22px);transition:.6s}
-  .reveal.in{opacity:1;transform:none}
-
-  @media(max-width:860px){
-    nav .links{position:fixed;top:64px;left:0;right:0;background:var(--navy);flex-direction:column;padding:18px 26px;gap:16px;border-bottom:1px solid rgba(240,208,0,.25);transform:translateY(-130%);transition:.3s}
-    nav .links.open{transform:none}
+  @media(max-width:900px){
+    .hero .wrap,.about .cols,.bg{grid-template-columns:1fr;gap:40px}
+    .portrait{max-width:300px}
+    .awards ol{grid-template-columns:1fr}
+  }
+  @media(max-width:760px){
+    .links{position:fixed;top:64px;left:0;right:0;background:var(--navy);flex-direction:column;gap:0;padding:8px 24px 16px;border-bottom:1px solid rgba(240,208,0,.3);display:none}
+    .links.open{display:flex}
+    .links a{padding:12px 0;font-size:17px}
     .burger{display:block}
-    .cols{grid-template-columns:1fr}
-    .deco-r{width:220px;height:220px;border:36px solid var(--yellow)}
+    section{padding:72px 0}
+    .hero{padding:104px 0 64px}
+    .card,.card.lead{grid-column:span 12}
+    .job,.srow{grid-template-columns:1fr;gap:8px}
+    .lb{padding:72px 12px 120px}
+    .lb .prev,.lb .next{top:auto;bottom:64px;transform:none}
+  }
+  @media(prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *{transition:none!important}
   }
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<header><nav class="wrap">
-  <a class="brand" href="#home"><b>Y</b>ohana<span style="color:var(--yellow)">.</span></a>
+<header><nav class="wrap" aria-label="Main">
+  <a class="brand" href="#top">Agung<span>.</span></a>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
   <div class="links" id="menu">
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#portfolio">Portfolio</a>
+    <a href="#work">Work</a>
     <a href="#experience">Experience</a>
-    <a href="#education">Education</a>
-    <a href="#organization">Organization</a>
-    <a href="#achievements">Achievements</a>
+    <a href="#about">About</a>
     <a href="#skills">Skills</a>
     <a href="#contact">Contact</a>
   </div>
-  <button class="burger" id="burger" aria-label="menu">☰</button>
 </nav></header>
 
-<section class="hero" id="home">
-  <div class="deco deco-r"></div><div class="deco deco-b"></div><div class="deco deco-l"></div><div class="deco deco-x"></div>
+<main id="main">
+<section class="hero" id="top">
   <div class="wrap">
-    <span class="kick" data-t="nama"></span>
-    <h1><span data-t="nama"></span><br><span class="yel" data-t="role"></span></h1>
-    <p class="role" data-t="roleKecil" hidden></p>
-    <p data-t="tagline"></p>
-    <div class="chips"><span class="chip">Filmmaker</span><span class="chip">Designer</span><span class="chip" data-t="lokasi"></span></div>
-    <a class="cta" href="#portfolio" style="margin-top:30px">View Portfolio ↓</a>
-  </div>
-</section>
-
-<div class="band" id="band"></div>
-
-<section id="about">
-  <div class="wrap cols">
     <div>
-      <span class="k">About</span>
-      <h2 class="sec">Nice to meet you.<br>About <span style="color:var(--yellow)">me</span>.</h2>
-      <div class="tentang reveal" data-t="bioHtml"></div>
-    </div>
-    <div>
-      <img class="foto reveal" src="assets/pas-foto.jpg" alt="I Gede Agung Yohana Dharma">
-      <span class="k">Highlights</span>
-      <h2 class="sec" id="secSkill">Milestones</h2>
-      <div class="stat reveal">
-        <div><b data-t="angka1">50+</b><span data-t="angka1Lb">Video Projects</span></div>
-        <div><b data-t="angka2">300K+</b><span data-t="angka2Lb">Total Views</span></div>
+      <h1 id="heroName">I Gede Agung<br><em>Yohana Dharma</em></h1>
+      <p class="role" data-t="role">Filmmaker &amp; Designer</p>
+      <p class="tag" data-t="tagline"></p>
+      <p class="meta"><span data-t="lokasi">Bali, Indonesia</span></p>
+      <div class="actions">
+        <a class="btn solid" href="#work">See selected work</a>
+        <a class="btn line" href="WEB/CV-I%20Gede%20Agung%20Yohana%20Dharma-resume%202026%20-%20Bali.pdf" target="_blank" rel="noopener">Open CV (PDF)</a>
       </div>
     </div>
+    <figure class="portrait vf"><i></i>
+      <img src="assets/pas-foto.jpg" alt="Portrait of I Gede Agung Yohana Dharma" width="480" height="640" fetchpriority="high">
+    </figure>
   </div>
 </section>
 
-<section id="portfolio" style="background:linear-gradient(180deg,var(--navy) 0%,#04184d 100%)">
+<section class="work" id="work" aria-labelledby="workH">
   <div class="wrap">
-    <span class="k">Portfolio</span>
-    <h2 class="sec">Selected <span style="color:var(--yellow)">Works</span></h2>
-    <p class="sub">Click any project to preview details. Use tabs to filter by creative discipline.</p>
-    <div class="tabs" id="tabs"></div>
-    <div class="grid" id="grid"></div>
+    <div class="head"><span class="num">01</span><h2 id="workH">Selected work</h2>
+      <p>Films, video production, and design. Select a project to view it full size.</p></div>
+    <div class="tabs" id="tabs" role="tablist" aria-label="Work categories"></div>
+    <div class="grid" id="grid" role="tabpanel" aria-live="polite"><p class="state">Loading projects…</p></div>
   </div>
 </section>
 
-<section id="experience" style="background:linear-gradient(180deg,var(--navy) 0%,#04184d 100%)">
+<section class="paper" id="experience" aria-labelledby="expH">
   <div class="wrap">
-    <span class="k">Career</span>
-    <h2 class="sec">Work <span style="color:var(--yellow)">Experience</span></h2>
-    <div id="pengalamanList"></div>
+    <div class="head"><span class="num">02</span><h2 id="expH">Experience</h2></div>
+    <div id="jobs"><p class="state">Loading experience…</p></div>
   </div>
 </section>
 
-<section id="education" style="background:var(--navy)">
+<section class="about" id="about" aria-labelledby="aboutH">
   <div class="wrap">
-    <span class="k">Academic</span>
-    <h2 class="sec">Educational <span style="color:var(--yellow)">Background</span></h2>
-    <div id="pendidikanList"></div>
+    <div class="head"><span class="num">03</span><h2 id="aboutH">About</h2></div>
+    <div class="cols">
+      <div class="bio" id="bio"></div>
+      <div class="stats" id="stats"></div>
+    </div>
+    <div class="bg">
+      <div><h3 class="sub">Education</h3><div id="edu"></div></div>
+      <div><h3 class="sub">Organizations</h3><div id="orgs"></div></div>
+    </div>
+    <div class="awards"><h3 class="sub" style="font-family:var(--serif);font-size:26px;margin-bottom:8px">Achievements</h3><ol id="awards"></ol></div>
   </div>
 </section>
 
-<section id="organization" style="background:linear-gradient(180deg,var(--navy) 0%,#04184d 100%)">
+<section class="skills" id="skills" aria-labelledby="skillsH">
   <div class="wrap">
-    <span class="k">Leadership</span>
-    <h2 class="sec">Organizational <span style="color:var(--yellow)">Experience</span></h2>
-    <div id="organisasiList"></div>
+    <div class="head"><span class="num">04</span><h2 id="skillsH">Skills</h2></div>
+    <div id="skillRows"></div>
   </div>
 </section>
 
-<section id="achievements" style="background:linear-gradient(180deg,var(--navy) 0%,#04184d 100%)">
+<section class="contact" id="contact" aria-labelledby="contactH">
   <div class="wrap">
-    <span class="k">Honors</span>
-    <h2 class="sec">Awards & <span style="color:var(--yellow)">Achievements</span></h2>
-    <ul id="achievementList" style="list-style:none;display:grid;gap:16px"></ul>
+    <h2 id="contactH">Planning a film, an ad, or a video series? Let's talk.</h2>
+    <p class="lede">Open to remote and on-site work from Bali.</p>
+    <a class="mail" id="mail" href="mailto:agungyohana05@gmail.com">agungyohana05@gmail.com</a>
+    <div class="actions" id="contactBtns"></div>
   </div>
 </section>
+</main>
 
-<section id="skills" style="background:var(--navy)">
-  <div class="wrap">
-    <span class="k">Expertise</span>
-    <h2 class="sec">Skills & <span style="color:var(--yellow)">Proficiencies</span></h2>
-    <div id="skillsContainer"></div>
-  </div>
-</section>
+<footer><div class="wrap"><span>© <span id="year"></span> <span data-t="nama">I Gede Agung Yohana Dharma</span></span><a href="#top">Back to top</a></div></footer>
 
-<section class="kontak" id="contact">
-  <div class="wrap">
-    <span class="k">Get In Touch</span>
-    <h2 class="sec">Let's <span style="color:var(--yellow)">Collaborate</span></h2>
-    <div class="kbtns" id="kontakBtns"></div>
-    <a class="kbtn gh" style="margin-top:14px" href="WEB/CV-I%20Gede%20Agung%20Yohana%20Dharma-resume%202026%20-%20Bali.pdf" target="_blank" rel="noopener">Lihat CV (PDF) ⇩</a>
-  </div>
-</section>
-
-<footer><div class="wrap">© <span id="tahun"></span> <b data-t="nama"></b> — Filmmaker & Designer. All rights reserved.</div></footer>
-
-<div class="lb" id="lb"><button class="x" id="lbX">✕</button><img id="lbImg" alt="karya"><div class="cap" id="lbCap"></div><button class="nav prev" id="lbPrev">‹</button><button class="nav next" id="lbNext">›</button></div>
-<div class="toast" id="toast"></div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Project preview">
+  <button class="x" id="lbX" aria-label="Close preview">✕</button>
+  <img id="lbImg" alt="">
+  <div class="lcap" id="lbCap"></div>
+  <button class="prev" id="lbPrev" aria-label="Previous project">‹</button>
+  <button class="next" id="lbNext" aria-label="Next project">›</button>
+</div>
 
 <script>
-/* ====== DATA CADANGAN (fallback bila konten.json tidak terbaca) ====== */
-const DEFAULT = {
-  nama:"I Gede Agung Yohana Dharma", role:"Filmmaker & Designer",
-  lokasi:"Bali, Indonesia",
-  tagline:"Multidisciplinary film and digital content producer with 2+ years experience in video production, directing, and creative content management.",
-  bio:"Film and Television graduate from Indonesian Institute of The Arts Yogyakarta with experience leading video production for YouTube channels (300K+ views), directing short and documentary films, and managing creative content.\n\nServed as Production Manager at Fixinema Media and Production Assistant at WKWK Project by Genflix (2M subscribers). Experienced in writing, directing, producing, graphic design, and festival programming.",
-  angka1:"50+", angka1Lb:"Video Projects",
-  angka2:"300K+", angka2Lb:"Total Views",
-  kontak:{ email:"agungyohana05@gmail.com", wa:"6289682465080", linkedin:"linkedin.com/in/agungyohana", behance:"https://www.behance.net/gallery/247136419/PORTOFOLIO-2026" },
-  pengalaman:[
-    {posisi:"Production Assistant",perusahaan:"WKWK Project By Genflix",periode:"Oct 2024 - Jan 2025",lokasi:"Jakarta",deskripsi:"A YouTube-based podcast and entertainment channel under Genflix, producing talk shows and creative video content featuring public figures and industry professionals, with a large national audience. Assisted the production team for WKWK Project by Genflix, a YouTube channel with nearly 2 million subscribers. Contributed to the production of 20+ podcast videos, supporting videography, photography, and editing processes. Worked on podcast, in-house content, and inter-company collaboration projects. Served as Prop Master for a Bank Sinarmas campaign video. Handled hundreds of documentation photographs for social events, internal company activities, and ceremonial events."},
-    {posisi:"YouTube Production Manager",perusahaan:"Fixinema Media Creative",periode:"Aug 2023 - May 2024",lokasi:"Yogyakarta",deskripsi:"Creative media production company specializing in film-related content, videography, photography, social media content, and audiovisual production for brands and creative projects. Created and developed a company YouTube channel focused on film and creative industries. Managed end-to-end content production: idea development, content planning, and execution. Produced 30 film podcast videos featuring Indonesian film industry professionals. Created 30+ Instagram carousel posts related to film knowledge and industry insights. Developed dozens of educational film videos. Achieved 300,000 total YouTube views and 3,500 watch hours within one year."},
-    {posisi:"Graphic Designer",perusahaan:"Reka Visual Studio",periode:"Jul 2021 - Aug 2022",lokasi:"Denpasar",deskripsi:"Creative agency focusing on visual communication, graphic design, motion graphics, and digital content production for corporate and commercial needs. Worked in a flexible arrangement (remote and on-site) supporting social media content production for in-house and client companies. Produced 50+ social media contents including stories, vertical videos, and graphic posts, involved from asset preparation to final delivery. Created various content formats such as graphic design and motion graphics. Assisted in photo and video production for client social media content. Utilized industry-standard tools: Adobe Photoshop, Illustrator, After Effects, and Premiere Pro."},
-    {posisi:"Internship Graphic Designer",perusahaan:"Ganeshcom Studio",periode:"Jan 2021 - May 2021",lokasi:"Denpasar",deskripsi:"Information technology company providing application and software development services, with a dedicated content and creative division supporting digital products and corporate communication. Created 2D graphic designs and 2D motion graphics for company and client social media content. Produced graphic assets using Adobe Photoshop and Adobe Illustrator, and animated motion graphics using Adobe After Effects. Contributed to the production of one 2D motion graphic video for the company profile. Produced 10+ graphic contents in the form of Instagram Reels, posts, and stories. Assisted in developing graphic design materials for the company profile during the internship period."}
-  ],
-  organisasi:[
-    {posisi:"Film Programmer",organisasi:"Kamisinema",periode:"Sep 2022 - Dec 2023",lokasi:"Yogyakarta",deskripsi:"A film appreciation and screening organization at the Faculty of Recorded Media, Indonesian Institute of the Arts (ISI) Yogyakarta, focused on film exhibition, discussion, and audiovisual literacy. Organized regular film screenings held weekly or monthly, featuring one feature film or 3–6 short films per session. Curated short and feature films through internal archives and external scouting processes. Prepared and coordinated post-screening discussion and Q&A sessions. Served as Moderator, facilitating discussions and guiding audience Q&A with speakers and filmmakers."},
-    {posisi:"Programmer",organisasi:"Sewon Screening",periode:"Sep 2022 - Sep 2023",lokasi:"Yogyakarta",deskripsi:"Sewon Screening is an international campus film festival organized by the Indonesian Institute of the Arts (ISI) Yogyakarta students, focusing on film exhibition, curation, discussion, and audiovisual literacy, held annually for one week. Served as a Film Programmer, responsible for curating 300+ short films through open calls and scouting processes. Selected and developed two international feature film programs for public screenings. Initiated and curated an inclusive film program highlighting diverse perspectives and accessibility. Developed a film archive education program to introduce archival practices and film literacy. Organized and coordinated discussion programs with filmmakers and film professionals on various topics. Collaborated with internal teams to ensure screening schedules, program coherence, and audience engagement."}
-  ],
-  pendidikan:[
-    {institusi:"Indonesian Institute of The Arts Yogyakarta",gelar:"Bachelor of Film and Television",ipk:"3.50/4.00",periode:"Aug 2022 - Feb 2027",detail:"Consistently produced short films as semester-end projects. Served as Writer in 3 films, Director in 2 films, and Producer in 1 film. Produced 2 documentary films, one of which, Behind the Sea, received approximately USD 1,000 in funding from the National Research Agency. Created 3 short fiction films, several of which were selected for national-scale screenings. Currently developing one feature-length screenplay as a final project."},
-    {institusi:"SMK Negeri 1 Denpasar",gelar:"High School Diploma in Multimedia",nilai:"82.00/100.00",periode:"Jul 2019 - Jun 2022",detail:"Actively involved in a cinema organization producing short films and audiovisual works, with at least one production each semester. Completed formal studies in design, audio-visual production, and basic computer and networking fundamentals."}
-  ],
-  achievements:[
-    "Student Award Jury Member - Jogja-Netpac Asian Film Festival 2022",
-    "Received approximately USD 1,000 in funding from the National Research Agency for a short film titled Behind the Sea (2024)",
-    "Wrote a short film titled Heaven Pass, which was officially screened at a national-level film festival, the Bandung International Student Film Festival (2024)",
-    "Film Programmer at Sewon Screening - curated 300+ short films for international campus film festival"
-  ],
-  skills:{
-    production:["Directing","Videography","Video Editing","Writing","Producing"],
-    design:["Graphic Design","2D Motion Graphics","Adobe Photoshop","Adobe Illustrator","Adobe After Effects","Adobe Premiere Pro"],
-    soft:["Leadership","Communication","Research Skills","Time Management"],
-    language:["Indonesia","English"]
-  },
-  karya:{
-    Filmography:[
-      {file:"assets/desain/artboard-2.jpg",judul:"Filmography",tag:"Film Portfolio",isCategory:true},
-      {file:"assets/desain/artboard-2-1.jpg",judul:"Behind the Sea",tag:"Documentary Film",year:"2024"},
-      {file:"assets/desain/artboard-2-copy.jpg",judul:"Heaven Pass",tag:"Short Fiction Film",year:"2024"},
-      {file:"assets/desain/artboard-3.jpg",judul:"Film Project",tag:"Short Film",year:"2023"}
-    ],
-    "Graphic Design":[
-      {file:"assets/desain/artboard-4.jpg",judul:"Graphic Design Portfolio",tag:"Design Works",isCategory:true},
-      {file:"assets/desain/artboard-5-copy.jpg",judul:"Social Media Content",tag:"Digital Design",year:"2024"},
-      {file:"assets/desain/artboard-5.jpg",judul:"Social Media Content",tag:"Graphic Design",year:"2024"},
-      {file:"assets/desain/artboard-6.jpg",judul:"Social Media Content",tag:"Graphic Design",year:"2023"},
-      {file:"assets/desain/artboard-7.jpg",judul:"Social Media Content",tag:"Graphic Design",year:"2023"}
-    ],
-    "Video Production":[
-      {file:"assets/desain/artboard-4-copy.jpg",judul:"Video Production",tag:"Production Portfolio",isCategory:true},
-      {file:"assets/desain/artboard-9.jpg",judul:"Fixinema Podcast Series",tag:"Podcast Production & YouTube Content",year:"2024-2025",desc:"20+ episodes for 2M subscriber channel"},
-      {file:"assets/desain/artboard-8.jpg",judul:"WKWK Project Content",tag:"Podcast Production & YouTube Content",year:"2023-2024",desc:"30 episodes, 300K+ views"}
-    ]
-  }
-};
-
-let B = DEFAULT, WORKS = [], LBOX = [], LBI = 0, CAT = null;
-
 const $=s=>document.querySelector(s);
-const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
-const toast=m=>{const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("on"),2200);};
+const esc=s=>String(s??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+let B={},CAT="",WORKS=[],LBI=0,lastFocus=null;
 
-fetch("konten.json").then(r=>{if(!r.ok)throw 0;return r.json();}).then(d=>{B=Object.assign({},DEFAULT,d);build();}).catch(()=>{B=DEFAULT;build();});
+function load(){
+  fetch("konten.json").then(r=>{if(!r.ok)throw 0;return r.json();}).then(d=>{B=d;build();}).catch(fail);
+}
+function fail(){
+  const msg='<p class="state err">Content could not be loaded. <button type="button" onclick="location.reload()">Reload</button></p>';
+  ["#grid","#jobs"].forEach(s=>$(s).innerHTML=msg);
+}
+load();
 
 function build(){
-  document.querySelectorAll("[data-t]").forEach(el=>{
-    const v=el.getAttribute("data-t");
-    if(v==="nama") el.textContent=B.nama;
-    else if(v==="role") el.textContent=B.role;
-    else if(v==="roleKecil") el.textContent=B.role;
-    else if(v==="tagline") el.textContent=B.tagline;
-    else if(v==="lokasi") el.textContent=B.lokasi;
-    else if(v==="bio") el.textContent=B.bio;
-    else if(v==="bioHtml") el.innerHTML=B.bio.split("\n").map(p=>"<p>"+esc(p)+"</p>").join("");
-    else if(v in B) el.textContent=B[v];
-  });
-  document.title=B.nama+" — "+B.role;
-  $("#tahun").textContent=new Date().getFullYear();
-  $("#band").innerHTML=Array.from({length:6}).fill(B.role+"&nbsp;&nbsp;•&nbsp;&nbsp;"+B.nama+"&nbsp;&nbsp;•&nbsp;&nbsp;").join("");
+  document.querySelectorAll("[data-t]").forEach(el=>{const k=el.dataset.t;if(B[k])el.textContent=B[k];});
+  if(B.nama){const w=B.nama.split(" ");const cut=Math.ceil(w.length/2);
+    $("#heroName").innerHTML=esc(w.slice(0,cut).join(" "))+"<br><em>"+esc(w.slice(cut).join(" "))+"</em>";
+    document.title=B.nama+" | "+(B.role||"");}
+  $("#year").textContent=new Date().getFullYear();
+  renderTabs(); renderJobs(); renderAbout(); renderSkills(); renderContact();
+}
+
+function renderTabs(){
   const cats=Object.keys(B.karya||{});
-  $("#tabs").innerHTML=cats.map((c,i)=>'<button class="tab'+(i===0?" on":"")+'" data-cat="'+esc(c)+'">'+esc(c)+"</button>").join("");
-  $("#tabs").querySelectorAll(".tab").forEach(t=>t.onclick=()=>{CAT=t.getAttribute("data-cat");setCat();});
-  CAT=cats[0]; setCat();
-  renderKontak();
-  renderPengalaman();
-  renderPendidikan();
-  renderOrganisasi();
-  renderAchievements();
-  renderSkills();
-  bindReveal();
+  if(!cats.length){$("#tabs").innerHTML="";$("#grid").innerHTML='<p class="state">No projects yet.</p>';return;}
+  $("#tabs").innerHTML=cats.map(c=>'<button type="button" class="tab" role="tab" data-cat="'+esc(c)+'">'+esc(c)+"</button>").join("");
+  $("#tabs").querySelectorAll(".tab").forEach(t=>{
+    t.onclick=()=>setCat(t.dataset.cat);
+    t.onkeydown=e=>{if(e.key!=="ArrowRight"&&e.key!=="ArrowLeft")return;
+      const all=[...$("#tabs").children];let i=all.indexOf(t)+(e.key==="ArrowRight"?1:-1);
+      i=(i+all.length)%all.length;all[i].focus();setCat(all[i].dataset.cat);};
+  });
+  setCat(cats[0]);
+}
+function setCat(c){
+  CAT=c;
+  $("#tabs").querySelectorAll(".tab").forEach(t=>{const on=t.dataset.cat===c;t.setAttribute("aria-selected",on);t.tabIndex=on?0:-1;});
+  WORKS=(B.karya[c]||[]).filter(w=>!w.isCategory);
+  $("#grid").innerHTML=WORKS.length?WORKS.map((w,i)=>
+    '<button type="button" class="card'+(i===0?" lead":"")+'" data-i="'+i+'"><div class="frame"><img src="'+esc(w.file)+'" alt="" width="1400" height="990" loading="lazy"></div>'+
+    '<div class="cap"><b>'+esc(w.judul)+'</b><span>'+esc([w.tag,w.year].filter(Boolean).join(" · "))+'</span></div></button>').join("")
+    :'<p class="state">No projects in this category yet.</p>';
+  $("#grid").querySelectorAll(".card").forEach(c=>c.onclick=()=>openLb(+c.dataset.i));
 }
 
-function setCat(){
-  $("#tabs").querySelectorAll(".tab").forEach(t=>t.classList.toggle("on",t.getAttribute("data-cat")===CAT));
-  WORKS=(B.karya&&B.karya[CAT])||[];
-  grid();
+function renderJobs(){
+  const L=B.pengalaman||[];
+  $("#jobs").innerHTML=L.length?L.map(p=>{const cur=/present/i.test(p.periode||"");
+    return '<article class="job"><div class="when"><b>'+esc(p.periode)+'</b>'+esc(p.lokasi)+'</div><div><h3>'+esc(p.posisi)+(cur?'<span class="now">Current</span>':'')+'</h3><div class="org">'+esc(p.perusahaan)+'</div><p>'+esc(p.deskripsi)+'</p></div></article>';}).join("")
+    :'<p class="state">No experience listed yet.</p>';
 }
 
-function grid(){
-  $("#grid").innerHTML=WORKS.map((w,i)=>'<div class="card reveal" data-i="'+i+'"><img src="'+esc(w.file)+'" alt="'+esc(w.judul)+'" loading="lazy"><div class="info"><b>'+esc(w.judul)+'</b><span>'+esc(w.tag||"")+'</span></div></div>').join("");
-  $("#grid").querySelectorAll("[data-i]").forEach((c,idx)=>c.onclick=()=>openLb(idx));
-  bindReveal();
-}
-
-function renderKontak(){
-  const d=B.kontak||{};
-  let h="";
-  if(d.wa) h+='<a class="kbtn" href="https://wa.me/'+esc(String(d.wa).replace(/[^\d]/g,""))+'">WhatsApp</a>';
-  if(d.email) h+='<a class="kbtn" href="mailto:'+esc(d.email)+'">Email</a>';
-  if(d.linkedin) h+='<a class="kbtn gh" target="_blank" rel="noopener" href="https://'+esc(d.linkedin)+'">LinkedIn ↗</a>';
-  if(d.behance) h+='<a class="kbtn gh" target="_blank" rel="noopener" href="'+esc(d.behance)+'">Behance ↗</a>';
-  if(!h) h='<span style="color:var(--mut)">Isi kontak di konten.json</span>';
-  $("#kontakBtns").innerHTML=h;
-}
-
-function renderPengalaman(){
-  const list=B.pengalaman||[];
-  const html=list.map(p=>'<div class="reveal" style="background:rgba(0,80,157,.35);border:1px solid rgba(240,208,0,.18);padding:24px;border-radius:10px;margin-bottom:16px"><div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:8px"><b style="font-size:18px">'+esc(p.posisi)+'</b><span style="color:var(--yellow);font-size:13px">'+esc(p.periode)+'</span></div><div style="color:var(--mut);font-size:14px;margin-bottom:4px">'+esc(p.perusahaan)+' · '+esc(p.lokasi)+'</div><p style="color:#E6EDFA;font-size:15px;margin-top:12px">'+esc(p.deskripsi)+'</p></div>').join("");
-  $("#pengalamanList").innerHTML=html;
-}
-
-function renderPendidikan(){
-  const list=B.pendidikan||[];
-  const html=list.map(p=>'<div class="reveal" style="background:rgba(0,80,157,.35);border:1px solid rgba(240,208,0,.18);padding:24px;border-radius:10px;margin-bottom:16px"><b style="font-size:18px">'+esc(p.gelar)+'</b><div style="color:var(--mut);font-size:14px;margin:4px 0">'+esc(p.institusi)+' · '+esc(p.periode)+'</div>'+(p.ipk?'<div style="color:var(--yellow);font-size:14px">IPK: '+esc(p.ipk)+'</div>':'')+(p.nilai?'<div style="color:var(--yellow);font-size:14px">Nilai: '+esc(p.nilai)+'</div>':'')+(p.detail?'<p style="color:#E6EDFA;font-size:15px;margin-top:12px">'+esc(p.detail)+'</p>':'')+'</div>').join("");
-  $("#pendidikanList").innerHTML=html;
-}
-
-function renderOrganisasi(){
-  const list=B.organisasi||[];
-  const html=list.map(o=>'<div class="reveal" style="background:rgba(0,80,157,.35);border:1px solid rgba(240,208,0,.18);padding:24px;border-radius:10px;margin-bottom:16px"><div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:8px"><b style="font-size:18px">'+esc(o.posisi)+'</b><span style="color:var(--yellow);font-size:13px">'+esc(o.periode)+'</span></div><div style="color:var(--mut);font-size:14px;margin-bottom:4px">'+esc(o.organisasi)+' · '+esc(o.lokasi)+'</div><p style="color:#E6EDFA;font-size:15px;margin-top:12px">'+esc(o.deskripsi)+'</p></div>').join("");
-  $("#organisasiList").innerHTML=html;
-}
-
-function renderAchievements(){
-  const list=B.achievements||[];
-  const html=list.map(a=>'<li class="reveal" style="background:rgba(0,80,157,.35);border:1px solid rgba(240,208,0,.18);padding:16px 20px;border-radius:8px;display:flex;align-items:flex-start;gap:12px"><span style="color:var(--yellow);font-size:18px;flex-shrink:0">●</span><span style="color:#E6EDFA;font-size:15px;line-height:1.6">'+esc(a)+'</span></li>').join("");
-  $("#achievementList").innerHTML=html;
+function renderAbout(){
+  $("#bio").innerHTML=(B.bio||"").split("\n").filter(Boolean).map(p=>"<p>"+esc(p)+"</p>").join("");
+  const st=[[B.angka1,B.angka1Lb],[B.angka2,B.angka2Lb]].filter(s=>s[0]);
+  $("#stats").innerHTML=st.map(s=>"<div><b>"+esc(s[0])+"</b><span>"+esc(s[1])+"</span></div>").join("");
+  if(!st.length)$("#stats").remove();
+  $("#edu").innerHTML=(B.pendidikan||[]).map(p=>'<div class="entry"><h3>'+esc(p.gelar)+'</h3><div class="org">'+esc(p.institusi)+' · '+esc(p.periode)+'</div>'+
+    (p.ipk?'<div class="yel">GPA '+esc(p.ipk)+'</div>':'')+(p.nilai?'<div class="yel">Score '+esc(p.nilai)+'</div>':'')+(p.detail?'<p>'+esc(p.detail)+'</p>':'')+'</div>').join("");
+  $("#orgs").innerHTML=(B.organisasi||[]).map(o=>'<div class="entry"><h3>'+esc(o.posisi)+'</h3><div class="org">'+esc(o.organisasi)+' · '+esc(o.lokasi)+' · '+esc(o.periode)+'</div><p>'+esc(o.deskripsi)+'</p></div>').join("");
+  $("#awards").innerHTML=(B.achievements||[]).map(a=>"<li><span>"+esc(a)+"</span></li>").join("");
 }
 
 function renderSkills(){
-  const s=B.skills||{};
-  const order=["production","design","soft","language"];
-  const labels={"production":"Production","design":"Design","soft":"Soft Skills","language":"Language"};
-  let html="";
-  order.forEach(key=>{
-    if(s[key]&&s[key].length){
-      html+='<div class="reveal" style="margin-bottom:24px"><h3 style="color:var(--yellow);font-size:14px;letter-spacing:2px;text-transform:uppercase;margin-bottom:12px">'+labels[key]+'</h3><div style="display:flex;flex-wrap:wrap;gap:10px">'+s[key].map(sk=>'<span style="background:rgba(0,80,157,.35);border:1px solid rgba(240,208,0,.18);padding:8px 16px;border-radius:6px;font-size:13px">'+esc(sk)+'</span>').join("")+'</div></div>';
-    }
-  });
-  $("#skillsContainer").innerHTML=html;
+  const s=B.skills||{},labels={production:"Production",design:"Design",soft:"Working style",language:"Languages"};
+  $("#skillRows").innerHTML=Object.keys(labels).filter(k=>s[k]&&s[k].length).map(k=>
+    '<div class="srow"><h3>'+labels[k]+'</h3><ul>'+s[k].map(x=>"<li>"+esc(x)+"</li>").join("")+"</ul></div>").join("");
 }
 
-function openLb(i){
-  LBI=i; LBOX=WORKS;
-  showLb(true);
+function renderContact(){
+  const d=B.kontak||{};let h="";
+  if(d.email){$("#mail").href="mailto:"+d.email;$("#mail").textContent=d.email;}
+  if(d.wa)h+='<a class="btn solid" href="https://wa.me/'+esc(String(d.wa).replace(/\D/g,""))+'" target="_blank" rel="noopener">Message on WhatsApp</a>';
+  if(d.linkedin)h+='<a class="btn line" href="https://'+esc(d.linkedin.replace(/^https?:\/\//,""))+'" target="_blank" rel="noopener">LinkedIn</a>';
+  if(d.behance)h+='<a class="btn line" href="'+esc(d.behance)+'" target="_blank" rel="noopener">Behance</a>';
+  $("#contactBtns").innerHTML=h;
 }
-function showLb(on){
-  $("#lb").classList.toggle("on",on);
-  if(on){
-    const w=LBOX[LBI];
-    $("#lbImg").src=w.file; $("#lbImg").alt=w.judul;
-    $("#lbCap").innerHTML="<b>"+esc(w.judul)+"</b> &nbsp;·&nbsp; "+esc(w.tag||"")+" &nbsp;·&nbsp; "+String(LBI+1)+"/"+LBOX.length;
-  }
+
+function openLb(i){lastFocus=document.activeElement;LBI=i;showLb();$("#lb").classList.add("on");$("#lbX").focus();}
+function closeLb(){$("#lb").classList.remove("on");if(lastFocus)lastFocus.focus();}
+function showLb(){
+  const w=WORKS[LBI];$("#lbImg").src=w.file;$("#lbImg").alt=w.judul;
+  $("#lbCap").innerHTML="<b>"+esc(w.judul)+"</b> · "+esc([w.tag,w.year].filter(Boolean).join(" · "))+(w.desc?" · "+esc(w.desc):"")+" · "+(LBI+1)+"/"+WORKS.length;
 }
-$("#lbX").onclick=()=>showLb(false);
-$("#lb").onclick=e=>{if(e.target.id==="lb")showLb(false);};
-$("#lbPrev").onclick=e=>{e.stopPropagation();LBI=(LBI-1+LBOX.length)%LBOX.length;showLb(true);};
-$("#lbNext").onclick=e=>{e.stopPropagation();LBI=(LBI+1)%LBOX.length;showLb(true);};
+const step=n=>{LBI=(LBI+n+WORKS.length)%WORKS.length;showLb();};
+$("#lbX").onclick=closeLb;
+$("#lbPrev").onclick=()=>step(-1);
+$("#lbNext").onclick=()=>step(1);
+$("#lb").onclick=e=>{if(e.target.id==="lb")closeLb();};
 document.addEventListener("keydown",e=>{
   if(!$("#lb").classList.contains("on"))return;
-  if(e.key==="Escape")showLb(false);
-  if(e.key==="ArrowLeft")$("#lbPrev").click();
-  if(e.key==="ArrowRight")$("#lbNext").click();
+  if(e.key==="Escape")closeLb();
+  else if(e.key==="ArrowLeft")step(-1);
+  else if(e.key==="ArrowRight")step(1);
+  else if(e.key==="Tab"){const f=[$("#lbX"),$("#lbPrev"),$("#lbNext")];const i=f.indexOf(document.activeElement);
+    e.preventDefault();f[(i+(e.shiftKey?-1:1)+f.length)%f.length].focus();}
 });
 
-$("#burger").onclick=()=>$("#menu").classList.toggle("open");
-$("#menu").querySelectorAll("a").forEach(a=>a.onclick=()=>$("#menu").classList.remove("open"));
-
-function bindReveal(){
-  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}}),{threshold:.12});
-  document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
-}
+const menu=$("#menu"),burger=$("#burger");
+burger.onclick=()=>{const o=menu.classList.toggle("open");burger.setAttribute("aria-expanded",o);};
+menu.querySelectorAll("a").forEach(a=>a.onclick=()=>{menu.classList.remove("open");burger.setAttribute("aria-expanded","false");});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&menu.classList.contains("open")){menu.classList.remove("open");burger.setAttribute("aria-expanded","false");burger.focus();}});
 </script>
 </body>
 </html>

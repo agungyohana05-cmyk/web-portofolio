@@ -16,6 +16,13 @@
   },
   "pengalaman": [
     {
+      "posisi": "AI Video Editor",
+      "perusahaan": "ROTAMAYA",
+      "periode": "Dec 2026 - Present",
+      "lokasi": "Remote",
+      "deskripsi": "Digital advertising agency producing performance video ads for edtech and parenting app brands on Meta. Edit and produce AI-generated live-action drama VSLs (video sales letters) end to end, from script breakdown to final render. Delivered 14+ final ad videos within the first month, ranging from 30-second hooks to 11-minute story-driven VSLs, in 4:5 and 9:16 formats. Built consistent characters and key frames with Higgsfield, generated 100+ dialogue clips per video with Google Flow (Veo), and produced voice-over and voice matching with ElevenLabs. Edited with a custom Python + FFmpeg pipeline: captions, motion graphics, white-flash transitions, music, sound design, and loudness mastering to -14 LUFS. Audited every clip for continuity, lighting, eye-line, lip sync, and safe zones to keep outputs free of AI artifacts."
+    },
+    {
       "posisi": "Production Assistant",
       "perusahaan": "WKWK Project By Genflix",
       "periode": "Oct 2024 - Jan 2025",
@@ -83,7 +90,7 @@
     "Film Programmer at Sewon Screening - curated 300+ short films for international campus film festival"
   ],
   "skills": {
-    "production": ["Directing", "Videography", "Video Editing", "Writing", "Producing"],
+    "production": ["Directing", "Videography", "Video Editing", "Writing", "Producing", "AI Video Production", "Higgsfield", "Google Flow (Veo)", "ElevenLabs"],
     "design": ["Graphic Design", "2D Motion Graphics", "Adobe Photoshop", "Adobe Illustrator", "Adobe After Effects", "Adobe Premiere Pro"],
     "soft": ["Leadership", "Communication", "Research Skills", "Time Management"],
     "language": ["Indonesian", "English"]
@@ -104,8 +111,8 @@
     ],
     "Video Production": [
       { "file": "assets/desain/artboard-4-copy.jpg", "judul": "Video Production", "tag": "Production Portfolio", "isCategory": true },
-      { "file": "assets/desain/artboard-9.jpg", "judul": "Fixinema Podcast Series", "tag": "Podcast Production & YouTube Content", "year": "2024-2025", "desc": "20+ episodes for 2M subscriber channel" },
-      { "file": "assets/desain/artboard-8.jpg", "judul": "WKWK Project Content", "tag": "Podcast Production & YouTube Content", "year": "2023-2024", "desc": "30 episodes, 300K+ views" }
+      { "file": "assets/desain/artboard-9.jpg", "judul": "Fixinema Podcast Series", "tag": "Production Head · YouTube Podcast", "year": "2023-2024", "desc": "30 episodes, 300K+ views" },
+      { "file": "assets/desain/artboard-8.jpg", "judul": "WKWK Project Content", "tag": "Production Assistant · YouTube Podcast", "year": "2024-2025", "desc": "20+ episodes for a 2M subscriber channel" }
     ]
   }
 }

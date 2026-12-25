@@ -27,7 +27,9 @@ Focus: You can update this website yourself via **GitHub browser** — no termin
 > - `skills` — object with categories: `production`, `design`, `soft`, `language`.
 > - `karya` — projects per category (Filmography, Graphic Design, Video Production):
 >   `{ "file", "judul", "tag", "year", "desc", "isCategory" }`
->   - `isCategory: true` = first item as category cover.
+>   - `isCategory: true` = category title card. It is hidden on the site (the tab already shows the category name), so it is safe to keep or delete.
+>   - The first real project in each category is shown full width as the featured piece. Put your strongest project first.
+>   - Images display best at 1400 × 990 px (the current artboard size).
 >   - Add project = copy a `{...},` line and edit.
 >   - Remove project = delete its line.
 >   - **Important:** Last item in each array MUST NOT have a trailing comma.
@@ -50,9 +52,13 @@ Focus: You can update this website yourself via **GitHub browser** — no termin
 
 Top of `index.html` has `:root` block:
 ```
---navy:#00296B;  --blue:#00509D;  --yellow:#F0D000;
+--navy:#00296B;  --deep:#001F52;  --yellow:#F0D000;  --paper:#F5F1E6;
 ```
 Change hex codes after `#` to re-theme. (Usually not needed.)
+`--yellow` is the single accent: keep it for the name, the current role, and the main buttons only.
+Check text contrast after any color change (minimum 4.5:1 for body text).
+
+> Opening `index.html` by double-click shows "Content could not be loaded", because browsers block reading `konten.json` from `file://`. Preview with a local server instead (see "Local Development" below), or just check the live site after committing.
 
 ---
 
@@ -91,19 +97,20 @@ Change hex codes after `#` to re-theme. (Usually not needed.)
 
 ## Portfolio Structure (Current)
 
-- **Filmography** (Cover: `artboard-2.jpg` → "Filmography")
-  - Click → opens: Behind the Sea, Heaven Pass, Film Project
-- **Graphic Design** (Cover: `artboard-4.jpg` → "Graphic Design Portfolio")
-  - Click → opens: Social Media Content (4 items)
-- **Video Production** (Cover: `artboard-4-copy.jpg` → "Video Production")
-  - Click → opens: Fixinema Podcast Series, WKWK Project Content
+Tabs in the "Selected work" section. Featured (full width) = first project listed.
+
+- **Filmography**: Behind the Sea (featured), Heaven Pass, Film Project
+- **Graphic Design**: Social Media Content (4 items)
+- **Video Production**: Fixinema Podcast Series (featured), WKWK Project Content
+
+Click any project to open it full size; arrow keys or ‹ › move between projects, Esc closes.
 
 ---
 
 ## Local Development (Preview Before Push)
 
 ```bash
-cd "/Users/yohana/Documents/AI Project/MONEY GROWTH/website builder business/demo/PORTOFOLIO"
+cd "/Users/yohana/Documents/AI Project/PROJECT AGUNG/web-portofolio"
 python3 -m http.server 8080
 # Open http://localhost:8080
 ```
