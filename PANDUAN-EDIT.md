@@ -36,6 +36,15 @@ Focus: You can update this website yourself via **GitHub browser** — no termin
 
 ---
 
+## 1b. Replace the CV (PDF)
+
+1. Open folder `WEB` → **Add file → Upload files** → upload the new PDF with the exact same name
+   `CV-I Gede Agung Yohana Dharma-resume 2026 - Bali.pdf` → **Commit changes**.
+2. Open `index.html` → Edit → search `Bali.pdf?v=` → change the date after `?v=` to today (e.g. `?v=2027-01-15`) → Commit.
+   Without step 2, phones that opened the old CV keep showing it from their cache.
+
+---
+
 ## 2. Add / Replace IMAGES
 
 1. Open folder `assets/desain` (photography folder removed).
