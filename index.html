@@ -176,13 +176,44 @@
   .lb .next{right:18px;top:50%;transform:translateY(-50%)}
   .lb .x{top:16px;right:18px}
 
+  /*
+    GLASS (owner's direction: aqua-glass trend on the existing palette).
+    Frosted panels need color behind them, so the page gets a fixed field of soft navy and
+    yellow light; glass is limited to the nav, work tabs, work cards, outline buttons and the
+    lightbox controls. Paper and contact sections stay solid so long text keeps full contrast.
+  */
+  :root{--glass:rgba(255,255,255,.07);--glass-brd:rgba(255,255,255,.18);--glass-hi:inset 0 1px 0 rgba(255,255,255,.24)}
+  body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:
+    radial-gradient(55vmax 55vmax at 88% 6%,rgba(240,208,0,.22),transparent 60%),
+    radial-gradient(65vmax 65vmax at -5% 55%,rgba(58,112,214,.42),transparent 62%),
+    radial-gradient(50vmax 50vmax at 75% 105%,rgba(58,112,214,.28),transparent 65%),
+    var(--navy)}
+  .work,.skills,footer{background:transparent}
+  header{background:rgba(0,41,107,.42);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);border-bottom:1px solid var(--glass-brd)}
+  .tab{background:var(--glass);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-radius:999px;box-shadow:var(--glass-hi)}
+  .tab:hover{background:rgba(240,208,0,.16)}
+  .btn{border-radius:999px}
+  .btn.line{background:var(--glass);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:var(--glass-hi)}
+  .card .frame{padding:10px;border-radius:16px;background:var(--glass);border:1px solid var(--glass-brd);box-shadow:var(--glass-hi),0 18px 40px rgba(0,8,28,.35);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);transition:transform .25s,border-color .25s}
+  .card img{border-radius:9px}
+  .card:hover img{transform:none}
+  .card:hover .frame{transform:translateY(-4px);border-color:rgba(240,208,0,.55)}
+  .lb{background:rgba(0,14,38,.8);-webkit-backdrop-filter:blur(22px);backdrop-filter:blur(22px)}
+  .lb img{border-radius:10px}
+  .lb button{background:rgba(255,255,255,.1);border-color:var(--glass-brd);border-radius:50%;box-shadow:var(--glass-hi);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+  @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+    header{background:var(--navy)}
+    .card .frame{background:rgba(0,31,82,.9)}
+    .lb{background:rgba(0,14,38,.96)}
+  }
+
   @media(max-width:900px){
     .hero .wrap,.about .cols,.bg{grid-template-columns:1fr;gap:40px}
     .portrait{max-width:300px}
     .awards ol{grid-template-columns:1fr}
   }
   @media(max-width:760px){
-    .links{position:fixed;top:64px;left:0;right:0;background:var(--navy);flex-direction:column;gap:0;padding:8px 24px 16px;border-bottom:1px solid rgba(240,208,0,.3);display:none}
+    .links{position:fixed;top:64px;left:0;right:0;background:var(--deep);flex-direction:column;gap:0;padding:8px 24px 16px;border-bottom:1px solid var(--glass-brd);display:none}
     .links.open{display:flex}
     .links a{padding:12px 0;font-size:17px}
     .burger{display:block}
@@ -236,7 +267,7 @@
 <section class="work" id="work" aria-labelledby="workH">
   <div class="wrap">
     <div class="head"><span class="num">01</span><h2 id="workH">Selected work</h2>
-      <p>Short films, YouTube productions, and social media design. Select a project to see it full size.</p></div>
+      <p>AI video ads, short films, YouTube productions, and social media design. Select a project to see it full size.</p></div>
     <div class="tabs" id="tabs" role="tablist" aria-label="Work categories"></div>
     <div class="grid" id="grid" role="tabpanel" aria-live="polite"><p class="state">Loading projects…</p></div>
   </div>

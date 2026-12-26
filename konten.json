@@ -96,6 +96,29 @@
     "language": ["Indonesian", "English"]
   },
   "karya": {
+    "AI Video Editor": [
+      {
+        "file": "assets/desain/rotamaya-1.jpg",
+        "judul": "AI Forge Mastery",
+        "tag": "AI Video Editor · ROTAMAYA",
+        "year": "2026",
+        "desc": "AI-generated drama ads for Meta, 4:5"
+      },
+      {
+        "file": "assets/desain/rotamaya-2.jpg",
+        "judul": "NeuroFlex Activation",
+        "tag": "AI Video Editor · ROTAMAYA",
+        "year": "2026",
+        "desc": "Parenting drama ad for Meta, 9:16"
+      },
+      {
+        "file": "assets/desain/rotamaya-3.jpg",
+        "judul": "FluentTutor",
+        "tag": "AI Video Editor · ROTAMAYA",
+        "year": "2026",
+        "desc": "AI language tutor ads in English and Japanese, 4:5"
+      }
+    ],
     "Filmography": [
       { "file": "assets/desain/artboard-2.jpg", "judul": "Filmography", "tag": "Film Portfolio", "isCategory": true },
       { "file": "assets/desain/artboard-2-1.jpg", "judul": "Behind the Sea", "tag": "Documentary Film", "year": "2024" },
