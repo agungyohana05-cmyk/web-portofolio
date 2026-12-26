@@ -166,8 +166,11 @@
   .grid .state{grid-column:1/-1}
 
   /* watch link: yellow pill like the primary button, sits under the card caption */
-  .watch{display:inline-flex;align-items:center;min-height:44px;margin-top:12px;padding:0 20px;border-radius:999px;background:var(--yellow);color:var(--ink);font-weight:700;font-size:15px;text-decoration:none;border:2px solid var(--yellow)}
-  .watch:hover{background:#fff;border-color:#fff}
+  .watch{display:inline-flex;align-items:center;gap:10px;min-height:44px;margin-top:12px;padding:0 20px 0 14px;border-radius:999px;background:var(--glass);color:var(--yellow);font-weight:700;font-size:15px;text-decoration:none;border:1px solid rgba(240,208,0,.6);box-shadow:var(--glass-hi),0 8px 24px rgba(0,8,28,.3);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);transition:background .2s,color .2s}
+  /* play glyph: tells the reader this opens a video, not the image viewer */
+  .watch::before{content:"";width:0;height:0;border-style:solid;border-width:6px 0 6px 10px;border-color:transparent transparent transparent currentColor}
+  .watch:hover{background:var(--yellow);color:var(--ink);border-color:var(--yellow)}
+  .watch:active{transform:translateY(1px)}
   .lb .lcap .watch{margin:0 0 0 12px;vertical-align:middle}
   .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
