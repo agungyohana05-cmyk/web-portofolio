@@ -2,10 +2,10 @@
   "nama": "I Gede Agung Yohana Dharma",
   "role": "Filmmaker & Designer",
   "tagline": "Film and video producer from Bali. I write and direct short films, run YouTube productions, design for social media, and now edit AI-generated video ads.",
-  "bio": "I study Film and Television at the Indonesian Institute of the Arts Yogyakarta (graduating 2027). I have written, directed, and produced short fiction and documentary films, and my documentary Behind the Sea received research funding from Indonesia's National Research and Innovation Agency.\n\nOutside school I have worked in video production since 2021. At Fixinema I started a film podcast channel and grew it to 300,000 YouTube views in a year. At WKWK Project by Genflix I assisted on a channel with nearly 2 million subscribers. Today I edit AI-generated drama ads for ROTAMAYA, remotely from Bali.",
+  "bio": "I study Film and Television at the Indonesian Institute of the Arts Yogyakarta (graduating 2027). I have written, directed, and produced short fiction and documentary films, and my documentary Behind the Sea received research funding from Indonesia's National Research and Innovation Agency.\n\nOutside school I have worked in video production since 2021. At Fixinema I started a film podcast channel and grew it to 300,000 YouTube views in a year. At WKWK Project by Genflix I assisted on a channel with nearly 2 million subscribers. Today I edit AI-generated drama ads for Rotamaya, remotely from Bali.",
   "lokasi": "Bali, Indonesia",
   "angka1": "60+",
-  "angka1Lb": "Videos produced at Fixinema, WKWK, and ROTAMAYA",
+  "angka1Lb": "Videos produced at Fixinema, WKWK, and Rotamaya",
   "angka2": "300K+",
   "angka2Lb": "YouTube views on the Fixinema channel in one year",
   "kontak": {
@@ -17,7 +17,7 @@
   "pengalaman": [
     {
       "posisi": "AI Video Editor",
-      "perusahaan": "ROTAMAYA",
+      "perusahaan": "Rotamaya",
       "periode": "Dec 2026 - Present",
       "lokasi": "Remote",
       "deskripsi": "Digital ad agency making performance video ads for edtech and parenting apps on Meta. I produce and edit AI-generated live-action drama VSLs (video sales letters) from script breakdown to final render: 14+ finished ads in the first month, from 30-second hooks to 11-minute stories, in 4:5 and 9:16. I build consistent characters and key frames in Higgsfield, generate up to 107 dialogue clips per video in Google Flow (Veo), and record voice-over and voice matches in ElevenLabs. Editing runs on a custom Python and FFmpeg pipeline: captions, motion graphics, music, sound design, and loudness mastering to -14 LUFS. Every clip is checked for continuity, lighting, eye-line, lip sync, and safe zones before it goes into the cut."
@@ -118,98 +118,98 @@
       {
         "file": "assets/desain/rotamaya-01.jpg",
         "judul": "Meta Ads Video Promotion",
-        "tag": "AI Video Editor · ROTAMAYA",
+        "tag": "AI Video Editor · Rotamaya",
         "year": "2026",
         "desc": "AI skills course drama ad, 4:5, 9:43"
       },
       {
         "file": "assets/desain/rotamaya-02.jpg",
         "judul": "Meta Ads Video Promotion",
-        "tag": "AI Video Editor · ROTAMAYA",
+        "tag": "AI Video Editor · Rotamaya",
         "year": "2026",
         "desc": "AI skills course drama ad, 4:5, 7:07"
       },
       {
         "file": "assets/desain/rotamaya-03.jpg",
         "judul": "Meta Ads Video Promotion",
-        "tag": "AI Video Editor · ROTAMAYA",
+        "tag": "AI Video Editor · Rotamaya",
         "year": "2026",
         "desc": "AI skills course drama ad, 4:5, 7:26"
       },
       {
         "file": "assets/desain/rotamaya-04.jpg",
         "judul": "Meta Ads Video Promotion",
-        "tag": "AI Video Editor · ROTAMAYA",
+        "tag": "AI Video Editor · Rotamaya",
         "year": "2026",
         "desc": "AI skills course drama ad, 4:5, 7:31"
       },
       {
         "file": "assets/desain/rotamaya-05.jpg",
         "judul": "Meta Ads Video Promotion",
-        "tag": "AI Video Editor · ROTAMAYA",
+        "tag": "AI Video Editor · Rotamaya",
         "year": "2026",
         "desc": "AI skills course drama ad, 4:5, 7:22"
       },
       {
         "file": "assets/desain/rotamaya-06.jpg",
         "judul": "Meta Ads Video Promotion",
-        "tag": "AI Video Editor · ROTAMAYA",
+        "tag": "AI Video Editor · Rotamaya",
         "year": "2026",
         "desc": "AI skills course drama ad, 4:5, 1:58"
       },
       {
         "file": "assets/desain/rotamaya-07.jpg",
         "judul": "Meta Ads Video Promotion",
-        "tag": "AI Video Editor · ROTAMAYA",
+        "tag": "AI Video Editor · Rotamaya",
         "year": "2026",
         "desc": "AI skills course drama ad, 4:5, 2:04"
       },
       {
         "file": "assets/desain/rotamaya-08.jpg",
         "judul": "Meta Ads Video Promotion",
-        "tag": "AI Video Editor · ROTAMAYA",
+        "tag": "AI Video Editor · Rotamaya",
         "year": "2026",
         "desc": "AI skills course drama ad, 4:5, 1:59"
       },
       {
         "file": "assets/desain/rotamaya-09.jpg",
         "judul": "Meta Ads Video Promotion",
-        "tag": "AI Video Editor · ROTAMAYA",
+        "tag": "AI Video Editor · Rotamaya",
         "year": "2026",
         "desc": "AI skills course drama ad, 4:5, 2:01"
       },
       {
         "file": "assets/desain/rotamaya-10.jpg",
         "judul": "Meta Ads Video Promotion",
-        "tag": "AI Video Editor · ROTAMAYA",
+        "tag": "AI Video Editor · Rotamaya",
         "year": "2026",
         "desc": "Parenting drama ad, 9:16, 4:30"
       },
       {
         "file": "assets/desain/rotamaya-11.jpg",
         "judul": "Meta Ads Video Promotion",
-        "tag": "AI Video Editor · ROTAMAYA",
+        "tag": "AI Video Editor · Rotamaya",
         "year": "2026",
         "desc": "English tutor app ad, 4:5, 1:03"
       },
       {
         "file": "assets/desain/rotamaya-12.jpg",
         "judul": "Meta Ads Video Promotion",
-        "tag": "AI Video Editor · ROTAMAYA",
+        "tag": "AI Video Editor · Rotamaya",
         "year": "2026",
         "desc": "English tutor app ad, 4:5, 1:37"
       },
       {
         "file": "assets/desain/rotamaya-13.jpg",
         "judul": "Meta Ads Video Promotion",
-        "tag": "AI Video Editor · ROTAMAYA",
+        "tag": "AI Video Editor · Rotamaya",
         "year": "2026",
         "desc": "English tutor app ad, 4:5, 0:56"
       },
       {
         "file": "assets/desain/rotamaya-14.jpg",
         "judul": "Meta Ads Video Promotion",
-        "tag": "AI Video Editor · ROTAMAYA",
+        "tag": "AI Video Editor · Rotamaya",
         "year": "2026",
         "desc": "Japanese tutor app ad, 3 cuts, 4:5, 1:04"
       }
