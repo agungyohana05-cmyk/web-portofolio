@@ -6,24 +6,25 @@
 <meta name="theme-color" content="#00296B">
 <meta name="description" content="I Gede Agung Yohana Dharma, filmmaker and AI video editor in Bali. Short films, YouTube productions, AI video ads, and social media design.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="I Gede Agung Yohana Dharma | Filmmaker & Designer">
+<meta property="og:title" content="I Gede Agung Yohana Dharma | Filmmaker & Video Editor">
 <meta property="og:description" content="Film, video production, AI video editing, and graphic design portfolio.">
 <meta property="og:image" content="https://agungyohana05-cmyk.github.io/web-portofolio/assets/pas-foto.jpg">
 <meta property="og:url" content="https://agungyohana05-cmyk.github.io/web-portofolio/">
 <meta name="twitter:card" content="summary_large_image">
-<title>I Gede Agung Yohana Dharma | Filmmaker & Designer</title>
-<link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="%2300296B"/><text x="50" y="72" font-size="64" text-anchor="middle" font-family="Georgia" fill="%23F0D000">Y</text></svg>'>
+<title>I Gede Agung Yohana Dharma | Filmmaker & Video Editor</title>
+<link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="%2300296B"/><text x="50" y="72" font-size="64" text-anchor="middle" font-family="Georgia" fill="%23F0D000">A</text></svg>'>
 <style>
   /*
     Palette: navy + deep navy carry the existing brand; yellow is the single accent,
     used only for focal points (name highlight, current role, primary actions).
-    Experience is a glass timeline: one frosted panel per role on a yellow rail.
+    Experience is a glass timeline: one panel per role on a yellow rail. Reference lists
+    (education, organizations, achievements, skills) stay as ruled lists on purpose.
     Serif (Georgia) for headings keeps the editorial, film-credit voice of the old site.
     Motif: viewfinder corner marks, borrowed from a camera frame, on the portrait and section numbers.
   */
   :root{
     --navy:#00296B; --deep:#001F52; --yellow:#F0D000;
-    --ink:#0B1430; --paper:#F5F1E6; --paper-mut:#4A5878;
+    --ink:#0B1430;
     --mut:#AFC2E0; --text:#E6EDFA;
     --serif:Georgia,"Times New Roman",serif;
     --sans:"Helvetica Neue",Helvetica,Arial,sans-serif;
@@ -32,10 +33,11 @@
   html{scroll-behavior:smooth;scroll-padding-top:72px}
   body{font-family:var(--sans);background:var(--navy);color:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
   img{display:block;max-width:100%;height:auto}
+  p{text-wrap:pretty}
   a{color:inherit}
   a,button,summary,[role="button"]{cursor:pointer}
   :focus-visible{outline:3px solid var(--yellow);outline-offset:3px;border-radius:2px}
-  .paper :focus-visible,.contact :focus-visible{outline-color:var(--ink)}
+  .contact :focus-visible{outline-color:var(--ink)}
   .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
   .skip{position:absolute;left:-999px;top:8px;background:var(--yellow);color:var(--ink);padding:10px 16px;z-index:200;font-weight:700}
   .skip:focus{left:8px}
@@ -47,8 +49,8 @@
   .brand span{color:var(--yellow)}
   .links{margin-left:auto;display:flex;gap:28px;font-size:15px}
   .links a{text-decoration:none;padding:10px 0;border-bottom:2px solid transparent}
-  .links a:hover{color:var(--yellow);border-color:var(--yellow)}
-  .burger{display:none;margin-left:auto;background:none;border:1px solid rgba(255,255,255,.4);color:#fff;font-size:15px;padding:10px 14px;border-radius:4px;min-height:44px}
+  .links a:hover,.links a[aria-current="true"]{color:var(--yellow);border-color:var(--yellow)}
+  .burger{display:none;margin-left:auto;background:none;border:1px solid rgba(255,255,255,.4);color:#fff;font-size:15px;padding:10px 18px;border-radius:999px;min-height:44px}
   .burger:hover{border-color:var(--yellow);color:var(--yellow)}
 
   /* HERO */
@@ -80,8 +82,7 @@
   /* SECTION HEADINGS */
   section{padding:96px 0}
   .head{display:flex;align-items:baseline;gap:18px;margin-bottom:40px;flex-wrap:wrap}
-  .num{font-family:var(--serif);color:var(--yellow);font-size:20px}
-  .paper .num{color:var(--navy)}
+  .num{color:var(--yellow);font-size:17px;font-weight:700;letter-spacing:.02em}
   h2{font-family:var(--serif);font-size:clamp(32px,4.6vw,48px);line-height:1.1}
   .head p{flex:0 0 100%;color:var(--mut);font-size:16px}
   h3{font-size:19px;line-height:1.35}
@@ -102,20 +103,16 @@
   .card:hover img{transform:scale(1.03)}
   .card .cap{padding:12px 2px 0}
   .card .cap b{display:block;font-size:16px}
-  .card .cap span{color:var(--mut);font-size:14px}
+  .card .cap span{display:block;color:var(--mut);font-size:14px}
   .card:hover .cap b{color:var(--yellow)}
 
-  /* EXPERIENCE (paper) */
-  .paper{background:var(--paper);color:var(--ink)}
-  .paper .head p{color:var(--paper-mut)}
-  .job{display:grid;grid-template-columns:200px 1fr;gap:32px;padding:32px 0;border-top:1px solid rgba(0,41,107,.18)}
-  .job:last-child{border-bottom:1px solid rgba(0,41,107,.18)}
-  .job .when{font-size:15px;color:var(--paper-mut)}
-  .job .when b{display:block;color:var(--navy);font-size:16px}
-  .job h3{color:var(--navy)}
-  .job .org{color:var(--paper-mut);font-size:15px;margin-top:2px}
-  .job p{margin-top:12px;max-width:70ch;font-size:16px}
-  .now{display:inline-block;margin-left:10px;background:var(--navy);color:var(--yellow);font-size:13px;font-weight:700;padding:2px 8px;border-radius:3px;vertical-align:2px}
+  /* EXPERIENCE */
+  .job{display:grid;grid-template-columns:200px 1fr;gap:32px}
+  .job .when{font-size:15px}
+  .job .when b{display:block;font-size:16px}
+  .job .org{font-size:15px;margin-top:2px}
+  .job p{margin-top:12px;max-width:62ch;font-size:16px}
+  .now{display:inline-block;margin-left:10px;font-size:13px;font-weight:700;vertical-align:2px}
 
   /* ABOUT + BACKGROUND */
   .about .cols{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:start}
@@ -124,12 +121,12 @@
   .stats b{display:block;font-family:var(--serif);font-size:44px;line-height:1;color:var(--yellow)}
   .stats span{color:var(--mut);font-size:15px}
   .bg{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:72px}
-  .bg h3.sub{font-family:var(--serif);font-size:26px;margin-bottom:8px}
+  h3.sub{font-family:var(--serif);font-size:26px;margin-bottom:8px}
   .entry{padding:22px 0;border-top:1px solid rgba(175,194,224,.25)}
   .entry .org{color:var(--mut);font-size:15px;margin-top:2px}
   .entry .yel{color:var(--yellow);font-size:15px;margin-top:4px}
   .entry p{color:var(--text);font-size:15.5px;margin-top:10px}
-  /* justified body paragraphs (owner's choice); hyphenation keeps word gaps even on narrow screens */
+  /* justified body paragraphs (owner's choice) on wide screens; phones get ragged-right (see 760px query) because narrow justify leaves holes */
   .job p,.bio p,.entry p{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
   .awards{margin-top:72px}
   .awards ol{list-style:none;counter-reset:a;display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
@@ -146,7 +143,8 @@
   .contact{background:var(--yellow);color:var(--ink)}
   .contact h2{max-width:760px}
   .contact .lede{margin-top:16px;font-size:18px;max-width:560px}
-  .mail{display:inline-block;margin-top:28px;font-family:var(--serif);font-size:clamp(22px,3.6vw,36px);color:var(--ink);text-underline-offset:6px;text-decoration-thickness:2px;word-break:break-all}
+  /* sans on purpose: Georgia only has old-style figures, so "05" read as "o5" */
+  .mail{display:inline-block;margin-top:28px;font-weight:700;letter-spacing:-.01em;font-size:clamp(22px,3.6vw,34px);color:var(--ink);text-underline-offset:6px;text-decoration-thickness:2px;word-break:break-all}
   .mail:hover{color:var(--navy)}
   .contact .actions .btn{border-color:var(--ink);color:var(--ink)}
   .contact .actions .btn.solid{background:var(--ink);color:var(--yellow)}
@@ -160,12 +158,11 @@
 
   /* STATES */
   .state{padding:24px 0;color:var(--mut);font-size:16px}
-  .state button{margin-left:8px;background:none;border:1px solid currentColor;color:inherit;min-height:44px;padding:0 14px;border-radius:4px}
+  .state button{margin-left:8px;background:none;border:1px solid currentColor;color:inherit;min-height:44px;padding:0 18px;border-radius:999px}
   .state.err{color:#fff}
-  .paper .state{color:var(--paper-mut)}
   .grid .state{grid-column:1/-1}
 
-  /* watch link: yellow pill like the primary button, sits under the card caption */
+  /* watch link: glass pill with a play glyph, sits under the card caption */
   .watch{display:inline-flex;align-items:center;gap:10px;min-height:44px;margin-top:12px;padding:0 20px 0 14px;border-radius:999px;background:var(--glass);color:var(--yellow);font-weight:700;font-size:15px;text-decoration:none;border:1px solid rgba(240,208,0,.6);box-shadow:var(--glass-hi),0 8px 24px rgba(0,8,28,.3);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);transition:background .2s,color .2s}
   /* play glyph: tells the reader this opens a video, not the image viewer */
   .watch::before{content:"";width:0;height:0;border-style:solid;border-width:6px 0 6px 10px;border-color:transparent transparent transparent currentColor}
@@ -189,8 +186,10 @@
   /*
     GLASS (owner's direction: aqua-glass trend on the existing palette).
     Frosted panels need color behind them, so the page gets a fixed field of soft navy and
-    yellow light; glass is limited to the nav, work tabs, work cards, outline buttons and the
-    lightbox controls. Paper and contact sections stay solid so long text keeps full contrast.
+    yellow light, plus a light pool behind the work grid. Real backdrop blur is kept where content
+    scrolls behind it (header, lightbox, tabs); cards and panels use the tinted fill and highlight
+    only, which looks the same over flat navy and keeps scrolling smooth on phones.
+    The contact section stays solid yellow as the closing focal point.
   */
   :root{--glass:rgba(255,255,255,.07);--glass-brd:rgba(255,255,255,.18);--glass-hi:inset 0 1px 0 rgba(255,255,255,.24)}
   body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:
@@ -199,22 +198,26 @@
     radial-gradient(50vmax 50vmax at 75% 105%,rgba(58,112,214,.28),transparent 65%),
     var(--navy)}
   .work,.skills,footer{background:transparent}
+  .work{position:relative;isolation:isolate}
+  .work::before{content:"";position:absolute;inset:6% 0;z-index:-1;pointer-events:none;background:
+    radial-gradient(55% 45% at 72% 38%,rgba(58,112,214,.34),transparent 70%),
+    radial-gradient(35% 30% at 12% 78%,rgba(240,208,0,.10),transparent 70%)}
   header{background:rgba(0,41,107,.42);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);border-bottom:1px solid var(--glass-brd)}
   .tab{background:var(--glass);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-radius:999px;box-shadow:var(--glass-hi)}
   .tab:hover{background:rgba(240,208,0,.16)}
   .btn{border-radius:999px}
   .btn.line{background:var(--glass);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:var(--glass-hi)}
-  .card .frame{padding:10px;border-radius:16px;background:var(--glass);border:1px solid var(--glass-brd);box-shadow:var(--glass-hi),0 18px 40px rgba(0,8,28,.35);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);transition:transform .25s,border-color .25s}
+  .card .frame{padding:10px;border-radius:16px;background:var(--glass);border:1px solid var(--glass-brd);box-shadow:var(--glass-hi),0 18px 40px rgba(0,8,28,.35);transition:transform .25s,border-color .25s}
   .card img{border-radius:9px}
   .card:hover img{transform:none}
   .card:hover .frame{transform:translateY(-4px);border-color:rgba(240,208,0,.55)}
   .lb{background:rgba(0,14,38,.8);-webkit-backdrop-filter:blur(22px);backdrop-filter:blur(22px)}
-  .lb img{border-radius:10px}
+  .lb img{border-radius:12px}
   .lb button{background:rgba(255,255,255,.1);border-color:var(--glass-brd);border-radius:50%;box-shadow:var(--glass-hi);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
   /* experience timeline: yellow rail, one glass panel per role, current role gets a filled dot */
   #jobs{position:relative;padding-left:34px}
   #jobs::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--yellow),rgba(240,208,0,.15))}
-  .exp .job{position:relative;padding:28px;margin-bottom:16px;border:1px solid var(--glass-brd);border-radius:16px;background:var(--glass);box-shadow:var(--glass-hi);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+  .exp .job{position:relative;padding:28px;margin-bottom:16px;border:1px solid var(--glass-brd);border-radius:16px;background:var(--glass);box-shadow:var(--glass-hi)}
   .exp .job:last-child{border-bottom:1px solid var(--glass-brd);margin-bottom:0}
   .exp .job::before{content:"";position:absolute;left:-34px;top:34px;width:16px;height:16px;border-radius:50%;background:var(--navy);border:2px solid var(--yellow)}
   .exp .job.cur::before{background:var(--yellow);box-shadow:0 0 0 5px rgba(240,208,0,.2)}
@@ -227,7 +230,6 @@
   .exp .state{color:var(--mut)}
   @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
     header{background:var(--navy)}
-    .card .frame{background:rgba(0,31,82,.9)}
     .lb{background:rgba(0,14,38,.96)}
   }
 
@@ -248,8 +250,16 @@
     #jobs{padding-left:26px}
     .exp .job{padding:20px}
     .exp .job::before{left:-26px;top:26px}
-    .lb{padding:72px 12px 120px}
-    .lb .prev,.lb .next{top:auto;bottom:64px;transform:none}
+    .job p,.bio p,.entry p{text-align:left;hyphens:manual;-webkit-hyphens:manual}
+    /* phone hero: small portrait above the name so the work starts about one screen earlier */
+    .hero .wrap{gap:24px}
+    .hero .portrait{order:-1;max-width:150px;padding:9px}
+    .hero .vf::before,.hero .vf::after,.hero .vf i::before,.hero .vf i::after{width:18px;height:18px}
+    /* lightbox: arrows move to the top bar so the caption and watch link own the bottom */
+    .lb{padding:80px 12px 132px}
+    .lb .prev,.lb .next{top:16px;transform:none}
+    .lb .prev{left:18px}
+    .lb .next{left:76px;right:auto}
   }
   @media(prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
@@ -277,16 +287,15 @@
   <div class="wrap">
     <div>
       <h1 id="heroName">I Gede Agung<br><em>Yohana Dharma</em></h1>
-      <p class="role" data-t="role">Filmmaker &amp; Designer</p>
+      <p class="role" data-t="role">Filmmaker &amp; Video Editor</p>
       <p class="tag" data-t="tagline"></p>
-      <p class="meta"><span data-t="lokasi">Bali, Indonesia</span></p>
       <div class="actions">
         <a class="btn solid" href="#work">See selected work</a>
         <a class="btn line" href="WEB/CV-I%20Gede%20Agung%20Yohana%20Dharma-resume%202026%20-%20Bali.pdf?v=2026-12-27" target="_blank" rel="noopener">Open CV (PDF)</a>
       </div>
     </div>
     <figure class="portrait vf"><i></i>
-      <img src="assets/pas-foto.jpg" alt="Portrait of I Gede Agung Yohana Dharma" width="480" height="640" fetchpriority="high">
+      <img src="assets/pas-foto.jpg" alt="Portrait of I Gede Agung Yohana Dharma" width="600" height="675" fetchpriority="high">
     </figure>
   </div>
 </section>
@@ -294,9 +303,9 @@
 <section class="work" id="work" aria-labelledby="workH">
   <div class="wrap">
     <div class="head"><span class="num">01</span><h2 id="workH">Selected work</h2>
-      <p>AI video ads, short films, YouTube productions, and social media design. Select a project to see it full size.</p></div>
+      <p>Short films, social media design, YouTube productions, and AI video ads. Select a project to see it full size.</p></div>
     <div class="tabs" id="tabs" role="tablist" aria-label="Work categories"></div>
-    <div class="grid" id="grid" role="tabpanel" aria-live="polite"><p class="state">Loading projects…</p></div>
+    <div class="grid" id="grid" role="tabpanel"><p class="state">Loading projects…</p></div>
   </div>
 </section>
 
@@ -318,7 +327,7 @@
       <div><h3 class="sub">Education</h3><div id="edu"></div></div>
       <div><h3 class="sub">Organizations</h3><div id="orgs"></div></div>
     </div>
-    <div class="awards"><h3 class="sub" style="font-family:var(--serif);font-size:26px;margin-bottom:8px">Achievements</h3><ol id="awards"></ol></div>
+    <div class="awards"><h3 class="sub">Achievements</h3><ol id="awards"></ol></div>
   </div>
 </section>
 
@@ -375,7 +384,7 @@ function build(){
 function renderTabs(){
   const cats=Object.keys(B.karya||{});
   if(!cats.length){$("#tabs").innerHTML="";$("#grid").innerHTML='<p class="state">No projects yet.</p>';return;}
-  $("#tabs").innerHTML=cats.map(c=>'<button type="button" class="tab" role="tab" data-cat="'+esc(c)+'">'+esc(c)+"</button>").join("");
+  $("#tabs").innerHTML=cats.map((c,i)=>'<button type="button" class="tab" role="tab" id="tab'+i+'" aria-controls="grid" data-cat="'+esc(c)+'">'+esc(c)+"</button>").join("");
   $("#tabs").querySelectorAll(".tab").forEach(t=>{
     t.onclick=()=>setCat(t.dataset.cat);
     t.onkeydown=e=>{if(e.key!=="ArrowRight"&&e.key!=="ArrowLeft")return;
@@ -385,14 +394,14 @@ function renderTabs(){
   setCat(cats[0]);
 }
 // external video link (e.g. a film on YouTube) shown as its own button, outside the card button
-const watch=(w,cls)=>/^https:\/\//.test(w.link||"")?'<a class="'+cls+'" href="'+esc(w.link)+'" target="_blank" rel="noopener">Click to watch<span class="sr"> '+esc(w.judul)+' on YouTube (opens in a new tab)</span></a>':"";
+const watch=(w,cls)=>/^https:\/\//.test(w.link||"")?'<a class="'+cls+'" href="'+esc(w.link)+'" target="_blank" rel="noopener">Watch the film<span class="sr">: '+esc(w.judul)+' on YouTube (opens in a new tab)</span></a>':"";
 function setCat(c){
   CAT=c;
-  $("#tabs").querySelectorAll(".tab").forEach(t=>{const on=t.dataset.cat===c;t.setAttribute("aria-selected",on);t.tabIndex=on?0:-1;});
+  $("#tabs").querySelectorAll(".tab").forEach(t=>{const on=t.dataset.cat===c;t.setAttribute("aria-selected",on);t.tabIndex=on?0:-1;if(on)$("#grid").setAttribute("aria-labelledby",t.id);});
   WORKS=(B.karya[c]||[]).filter(w=>!w.isCategory);
   $("#grid").innerHTML=WORKS.length?WORKS.map((w,i)=>
     '<div class="item'+(i===0?" lead":"")+'"><button type="button" class="card" data-i="'+i+'"><div class="frame"><img src="'+esc(w.file)+'" alt="" width="1400" height="990" loading="lazy"></div>'+
-    '<div class="cap"><b>'+esc(w.judul)+'</b><span>'+esc([w.tag,w.year].filter(Boolean).join(" · "))+'</span></div></button>'+watch(w,"watch")+'</div>').join("")
+    '<div class="cap"><b>'+esc(w.judul)+'</b><span>'+esc([w.tag,w.year].filter(Boolean).join(" · "))+'</span>'+(w.desc?'<span>'+esc(w.desc)+'</span>':'')+'</div></button>'+watch(w,"watch")+'</div>').join("")
     :'<p class="state">No projects in this category yet.</p>';
   $("#grid").querySelectorAll(".card").forEach(c=>c.onclick=()=>openLb(+c.dataset.i));
 }
@@ -430,8 +439,12 @@ function renderContact(){
   $("#contactBtns").innerHTML=h;
 }
 
-function openLb(i){lastFocus=document.activeElement;LBI=i;showLb();$("#lb").classList.add("on");$("#lbX").focus();}
-function closeLb(){$("#lb").classList.remove("on");if(lastFocus)lastFocus.focus();}
+// opening pushes a history entry so the phone Back button closes the preview instead of leaving the page
+function openLb(i){lastFocus=document.activeElement;LBI=i;showLb();$("#lb").classList.add("on");
+  const one=WORKS.length<2;$("#lbPrev").hidden=one;$("#lbNext").hidden=one;
+  if(!(history.state&&history.state.lb))history.pushState({lb:1},"");$("#lbX").focus();}
+function closeLb(fromPop){$("#lb").classList.remove("on");if(fromPop!==true&&history.state&&history.state.lb)history.back();if(lastFocus)lastFocus.focus();}
+window.addEventListener("popstate",()=>{if($("#lb").classList.contains("on"))closeLb(true);});
 function showLb(){
   const w=WORKS[LBI];$("#lbImg").src=w.file;$("#lbImg").alt=w.judul;
   $("#lbCap").innerHTML="<b>"+esc(w.judul)+"</b> · "+esc([w.tag,w.year].filter(Boolean).join(" · "))+(w.desc?" · "+esc(w.desc):"")+" · "+(LBI+1)+"/"+WORKS.length+watch(w,"watch lbw");
@@ -446,7 +459,7 @@ document.addEventListener("keydown",e=>{
   if(e.key==="Escape")closeLb();
   else if(e.key==="ArrowLeft")step(-1);
   else if(e.key==="ArrowRight")step(1);
-  else if(e.key==="Tab"){const f=[$("#lbX"),$("#lbPrev"),$("#lbNext")];const i=f.indexOf(document.activeElement);
+  else if(e.key==="Tab"){const f=[...$("#lb").querySelectorAll("button:not([hidden]),a[href]")];const i=f.indexOf(document.activeElement);
     e.preventDefault();f[(i+(e.shiftKey?-1:1)+f.length)%f.length].focus();}
 });
 
@@ -454,6 +467,12 @@ const menu=$("#menu"),burger=$("#burger");
 burger.onclick=()=>{const o=menu.classList.toggle("open");burger.setAttribute("aria-expanded",o);};
 menu.querySelectorAll("a").forEach(a=>a.onclick=()=>{menu.classList.remove("open");burger.setAttribute("aria-expanded","false");});
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&menu.classList.contains("open")){menu.classList.remove("open");burger.setAttribute("aria-expanded","false");burger.focus();}});
+// marks the nav link of the section currently in view
+const navLinks=[...menu.querySelectorAll("a")];
+const spy=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;
+  navLinks.forEach(a=>a.toggleAttribute("aria-current",a.getAttribute("href")==="#"+en.target.id));
+  navLinks.forEach(a=>{if(a.hasAttribute("aria-current"))a.setAttribute("aria-current","true");});}),{rootMargin:"-45% 0px -50% 0px"});
+navLinks.forEach(a=>{const t=document.querySelector(a.getAttribute("href"));if(t)spy.observe(t);});
 </script>
 </body>
 </html>

@@ -1,6 +1,6 @@
 {
   "nama": "I Gede Agung Yohana Dharma",
-  "role": "Filmmaker & Designer",
+  "role": "Filmmaker & Video Editor",
   "tagline": "Film and video producer from Bali. I write and direct short films, run YouTube productions, design for social media, and now edit AI-generated video ads.",
   "bio": "I study Film and Television at the Indonesian Institute of the Arts Yogyakarta (graduating 2027). I have written, directed, and produced short fiction and documentary films, and my documentary Behind the Sea received research funding from Indonesia's National Research and Innovation Agency.\n\nOutside school I have worked in video production since 2021. At Fixinema I started a film podcast channel and grew it to 300,000 YouTube views in a year. At WKWK Project by Genflix I assisted on a channel with nearly 2 million subscribers. Today I edit AI-generated drama ads for Rotamaya, remotely from Bali.",
   "lokasi": "Bali, Indonesia",
@@ -24,7 +24,7 @@
     },
     {
       "posisi": "Production Assistant (Internship)",
-      "perusahaan": "WKWK Project By Genflix",
+      "perusahaan": "WKWK Project by Genflix",
       "periode": "Oct 2024 - Jan 2025",
       "lokasi": "Jakarta",
       "deskripsi": "Podcast and entertainment channel under Genflix with nearly 2 million YouTube subscribers, known for talk shows with public figures. I worked on 20+ podcast videos across videography, photography, and editing, on in-house shows and brand collaborations. I was Prop Master for a Bank Sinarmas campaign video and shot the photo documentation for company events."
@@ -69,7 +69,7 @@
   ],
   "pendidikan": [
     {
-      "institusi": "Indonesian Institute of The Arts Yogyakarta",
+      "institusi": "Indonesian Institute of the Arts Yogyakarta",
       "gelar": "Bachelor of Film and Television",
       "ipk": "3.50/4.00",
       "periode": "Aug 2022 - Feb 2027",
@@ -100,7 +100,7 @@
       { "file": "assets/desain/artboard-2.jpg", "judul": "Filmography", "tag": "Film Portfolio", "isCategory": true },
       { "file": "assets/desain/artboard-2-1.jpg", "judul": "Behind the Sea", "tag": "Documentary Film", "year": "2024", "link": "https://youtu.be/maMTPLygBJg" },
       { "file": "assets/desain/artboard-2-copy.jpg", "judul": "Heaven Pass", "tag": "Short Fiction Film", "year": "2024" },
-      { "file": "assets/desain/artboard-3.jpg", "judul": "Film Project", "tag": "Short Film", "year": "2023" }
+      { "file": "assets/desain/artboard-3.jpg", "judul": "Budiono and His Australia Dream & Social Bet", "tag": "Short Fiction & Documentary · Director", "year": "2022-2023" }
     ],
     "Graphic Design": [
       { "file": "assets/desain/artboard-4.jpg", "judul": "Graphic Design Portfolio", "tag": "Design Works", "isCategory": true },
@@ -114,7 +114,7 @@
       { "file": "assets/desain/artboard-9.jpg", "judul": "Fixinema Podcast Series", "tag": "Production Head · YouTube Podcast", "year": "2023-2024", "desc": "30 episodes, 300K+ views" },
       { "file": "assets/desain/artboard-8.jpg", "judul": "WKWK Project Content", "tag": "Production Assistant · YouTube Podcast", "year": "2024-2025", "desc": "20+ episodes for a 2M subscriber channel" }
     ],
-    "AI Video Editor": [
+    "AI Video Ads": [
       {
         "file": "assets/desain/rotamaya-01.jpg",
         "judul": "Meta Ads Video Promotion",
