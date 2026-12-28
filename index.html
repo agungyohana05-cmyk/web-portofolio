@@ -445,7 +445,7 @@ function openLb(i){lastFocus=document.activeElement;LBI=i;showLb();$("#lb").clas
 function closeLb(fromPop){$("#lb").classList.remove("on");if(fromPop!==true&&history.state&&history.state.lb)history.back();if(lastFocus)lastFocus.focus();}
 window.addEventListener("popstate",()=>{if($("#lb").classList.contains("on"))closeLb(true);});
 function showLb(){
-  const w=WORKS[LBI];$("#lbImg").src=w.file;$("#lbImg").alt=w.judul;
+  const w=WORKS[LBI];$("#lbImg").src=w.full||w.file;$("#lbImg").alt=w.judul;
   $("#lbCap").innerHTML="<b>"+esc(w.judul)+"</b> · "+esc([w.tag,w.year].filter(Boolean).join(" · "))+(w.desc?" · "+esc(w.desc):"")+" · "+(LBI+1)+"/"+WORKS.length+watch(w,"watch lbw");
 }
 const step=n=>{LBI=(LBI+n+WORKS.length)%WORKS.length;showLb();};

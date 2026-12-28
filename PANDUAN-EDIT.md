@@ -26,7 +26,8 @@ Focus: You can update this website yourself via **GitHub browser** — no termin
 > - `achievements` — array of achievement strings.
 > - `skills` — object with categories: `production`, `design`, `soft`, `language`.
 > - `karya` — projects per category (Filmography, Graphic Design, Video Production):
->   `{ "file", "judul", "tag", "year", "desc", "isCategory" }`
+>   `{ "file", "judul", "tag", "year", "desc", "isCategory", "full" }`
+>   - `full` (optional) = image opened when the card is clicked, e.g. the bare poster without the blue panel, kept in `assets/desain/full/`.
 >   - `isCategory: true` = category title card. It is hidden on the site (the tab already shows the category name), so it is safe to keep or delete.
 >   - The first real project in each category is shown full width as the featured piece. Put your strongest project first.
 >   - Images display best at 1400 × 990 px (the current artboard size).
