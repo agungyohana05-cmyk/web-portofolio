@@ -363,7 +363,7 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&
 let B={},CAT="",WORKS=[],LBI=0,lastFocus=null;
 
 function load(){
-  fetch("konten.json").then(r=>{if(!r.ok)throw 0;return r.json();}).then(d=>{B=d;build();}).catch(fail);
+  fetch("konten.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json();}).then(d=>{B=d;build();}).catch(fail);
 }
 function fail(){
   const msg='<p class="state err">Content could not be loaded. <button type="button" onclick="location.reload()">Reload</button></p>';
