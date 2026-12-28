@@ -96,7 +96,6 @@
   .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:20px}
   /* artboards carry their own text, so they are shown uncropped; the first project runs full width as the focal piece */
   .item{grid-column:span 6}
-  .item.lead{grid-column:span 12}
   .card{display:block;width:100%;text-align:left;background:none;border:0;color:#fff;padding:0;font:inherit}
   .card .frame{overflow:hidden;border-radius:3px;background:var(--navy)}
   .card img{width:100%;aspect-ratio:1400/990;object-fit:cover;transition:transform .35s}
@@ -245,7 +244,7 @@
     .burger{display:block}
     section{padding:72px 0}
     .hero{padding:104px 0 64px}
-    .item,.item.lead{grid-column:span 12}
+    .item{grid-column:span 12}
     .job,.srow{grid-template-columns:1fr;gap:8px}
     #jobs{padding-left:26px}
     .exp .job{padding:20px}
@@ -400,7 +399,7 @@ function setCat(c){
   $("#tabs").querySelectorAll(".tab").forEach(t=>{const on=t.dataset.cat===c;t.setAttribute("aria-selected",on);t.tabIndex=on?0:-1;if(on)$("#grid").setAttribute("aria-labelledby",t.id);});
   WORKS=(B.karya[c]||[]).filter(w=>!w.isCategory);
   $("#grid").innerHTML=WORKS.length?WORKS.map((w,i)=>
-    '<div class="item'+(i===0?" lead":"")+'"><button type="button" class="card" data-i="'+i+'"><div class="frame"><img src="'+esc(w.file)+'" alt="" width="1400" height="990" loading="lazy"></div>'+
+    '<div class="item"><button type="button" class="card" data-i="'+i+'"><div class="frame"><img src="'+esc(w.file)+'" alt="" width="1400" height="990" loading="lazy"></div>'+
     '<div class="cap"><b>'+esc(w.judul)+'</b><span>'+esc([w.tag,w.year].filter(Boolean).join(" · "))+'</span>'+(w.desc?'<span>'+esc(w.desc)+'</span>':'')+'</div></button>'+watch(w,"watch")+'</div>').join("")
     :'<p class="state">No projects in this category yet.</p>';
   $("#grid").querySelectorAll(".card").forEach(c=>c.onclick=()=>openLb(+c.dataset.i));
