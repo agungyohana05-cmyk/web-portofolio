@@ -159,7 +159,8 @@
   .state{padding:24px 0;color:var(--mut);font-size:16px}
   .state button{margin-left:8px;background:none;border:1px solid currentColor;color:inherit;min-height:44px;padding:0 18px;border-radius:999px}
   .state.err{color:#fff}
-  .grid .state{grid-column:1/-1}
+  .grid .state,.grid .sub{grid-column:1/-1}
+  .grid .item+.sub{margin-top:36px}
 
   /* watch link: glass pill with a play glyph, sits under the card caption */
   .watch{display:inline-flex;align-items:center;gap:10px;min-height:44px;margin-top:12px;padding:0 20px 0 14px;border-radius:999px;background:var(--glass);color:var(--yellow);font-weight:700;font-size:15px;text-decoration:none;border:1px solid rgba(240,208,0,.6);box-shadow:var(--glass-hi),0 8px 24px rgba(0,8,28,.3);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);transition:background .2s,color .2s}
@@ -403,7 +404,7 @@ function setCat(c){
   $("#tabs").querySelectorAll(".tab").forEach(t=>{const on=t.dataset.cat===c;t.setAttribute("aria-selected",on);t.tabIndex=on?0:-1;if(on)$("#grid").setAttribute("aria-labelledby",t.id);});
   WORKS=(B.karya[c]||[]).filter(w=>!w.isCategory);
   $("#grid").innerHTML=WORKS.length?WORKS.map((w,i)=>
-    '<div class="item"><button type="button" class="card" data-i="'+i+'"><div class="frame"><img src="'+esc(w.file)+'" alt="" width="1400" height="990" loading="lazy"></div>'+
+    (w.sub&&w.sub!==WORKS[i-1]?.sub?'<h3 class="sub">'+esc(w.sub)+'</h3>':'')+'<div class="item"><button type="button" class="card" data-i="'+i+'"><div class="frame"><img src="'+esc(w.file)+'" alt="" width="1400" height="990" loading="lazy"></div>'+
     '<div class="cap"><b>'+esc(w.judul)+'</b><span>'+esc([w.tag,w.year].filter(Boolean).join(" · "))+'</span>'+(w.desc?'<span>'+esc(w.desc)+'</span>':'')+'</div></button>'+watch(w,"watch")+'</div>').join("")
     :'<p class="state">No projects in this category yet.</p>';
   $("#grid").querySelectorAll(".card").forEach(c=>c.onclick=()=>openLb(+c.dataset.i));

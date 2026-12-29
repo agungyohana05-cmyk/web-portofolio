@@ -25,8 +25,9 @@ Focus: You can update this website yourself via **GitHub browser** — no termin
 > - `pendidikan` — education array: `{ "institusi", "gelar", "ipk" / "nilai", "periode", "detail" }`
 > - `achievements` — array of achievement strings.
 > - `skills` — object with categories: `production`, `design`, `soft`, `language`.
-> - `karya` — projects per category (Filmography, Graphic Design, YouTube Thumbnails, Video Production, AI Video Ads):
->   `{ "file", "judul", "tag", "year", "desc", "isCategory", "full" }`
+> - `karya` — projects per category (Filmography, Graphic Design, Video Production, AI Video Ads):
+>   `{ "file", "judul", "tag", "year", "desc", "isCategory", "full", "sub" }`
+>   - `sub` (optional) = subheading inside a tab, e.g. `"Thumbnail"`. Give the same `sub` to every item in that group and keep them next to each other.
 >   - `full` (optional) = image opened when the card is clicked, e.g. the bare poster without the blue panel, kept in `assets/desain/full/`.
 >   - `isCategory: true` = category title card. It is hidden on the site (the tab already shows the category name), so it is safe to keep or delete.
 >   - The first real project in each category is shown full width as the featured piece. Put your strongest project first.
@@ -110,8 +111,7 @@ Check text contrast after any color change (minimum 4.5:1 for body text).
 Tabs in the "Selected work" section. Featured (full width) = first project listed.
 
 - **Filmography**: Behind the Sea (featured), Heaven Pass, Film Project
-- **Graphic Design**: Social Media Content (4 items)
-- **YouTube Thumbnails**: 100$ to 300k, Content Strategy, Mencari Rasa Bali (2 items)
+- **Graphic Design**: carousels, posters, social media content, then the "Thumbnail" subheading (4 items)
 - **Video Production**: Fixinema Podcast Series (featured), WKWK Project Content
 
 Click any project to open it full size; arrow keys or ‹ › move between projects, Esc closes.
