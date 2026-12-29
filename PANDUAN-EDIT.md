@@ -111,7 +111,7 @@ Check text contrast after any color change (minimum 4.5:1 for body text).
 Tabs in the "Selected work" section. Featured (full width) = first project listed.
 
 - **Filmography**: Behind the Sea (featured), Heaven Pass, Film Project
-- **Graphic Design**: carousels, posters, social media content, then the "Thumbnail" subheading (4 items)
+- **Graphic Design**: grouped by `sub`: Thumbnail (4), Carousel (2), Poster (6), Social Media (2)
 - **Video Production**: Fixinema Podcast Series (featured), WKWK Project Content
 
 Click any project to open it full size; arrow keys or ‹ › move between projects, Esc closes.
