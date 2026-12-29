@@ -25,7 +25,7 @@ Focus: You can update this website yourself via **GitHub browser** — no termin
 > - `pendidikan` — education array: `{ "institusi", "gelar", "ipk" / "nilai", "periode", "detail" }`
 > - `achievements` — array of achievement strings.
 > - `skills` — object with categories: `production`, `design`, `soft`, `language`.
-> - `karya` — projects per category (Filmography, Graphic Design, Video Production):
+> - `karya` — projects per category (Filmography, Graphic Design, YouTube Thumbnails, Video Production, AI Video Ads):
 >   `{ "file", "judul", "tag", "year", "desc", "isCategory", "full" }`
 >   - `full` (optional) = image opened when the card is clicked, e.g. the bare poster without the blue panel, kept in `assets/desain/full/`.
 >   - `isCategory: true` = category title card. It is hidden on the site (the tab already shows the category name), so it is safe to keep or delete.
@@ -111,6 +111,7 @@ Tabs in the "Selected work" section. Featured (full width) = first project liste
 
 - **Filmography**: Behind the Sea (featured), Heaven Pass, Film Project
 - **Graphic Design**: Social Media Content (4 items)
+- **YouTube Thumbnails**: 100$ to 300k, Content Strategy, Mencari Rasa Bali (2 items)
 - **Video Production**: Fixinema Podcast Series (featured), WKWK Project Content
 
 Click any project to open it full size; arrow keys or ‹ › move between projects, Esc closes.

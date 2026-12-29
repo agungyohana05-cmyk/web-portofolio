@@ -115,6 +115,40 @@
       { "file": "assets/desain/artboard-5-copy.jpg", "judul": "Social Media Content", "tag": "Digital Design", "year": "2024" },
       { "file": "assets/desain/artboard-5.jpg", "judul": "Social Media Content", "tag": "Graphic Design", "year": "2024" }
     ],
+    "YouTube Thumbnails": [
+      {
+        "file": "assets/desain/thumb-trading.jpg",
+        "full": "assets/desain/full/thumb-trading.jpg",
+        "judul": "100$ to 300k",
+        "tag": "YouTube Thumbnail",
+        "year": "2026",
+        "desc": "Pilot project"
+      },
+      {
+        "file": "assets/desain/thumb-strategi.jpg",
+        "full": "assets/desain/full/thumb-strategi.jpg",
+        "judul": "Content Strategy",
+        "tag": "YouTube Thumbnail",
+        "year": "2026",
+        "desc": "Pilot project"
+      },
+      {
+        "file": "assets/desain/thumb-jetski.jpg",
+        "full": "assets/desain/full/thumb-jetski.jpg",
+        "judul": "Mencari Rasa Bali: Jet Ski",
+        "tag": "YouTube Thumbnail",
+        "year": "2026",
+        "desc": "Pilot project"
+      },
+      {
+        "file": "assets/desain/thumb-skydive.jpg",
+        "full": "assets/desain/full/thumb-skydive.jpg",
+        "judul": "Mencari Rasa Bali: Skydive",
+        "tag": "YouTube Thumbnail",
+        "year": "2026",
+        "desc": "Pilot project"
+      }
+    ],
     "Video Production": [
       { "file": "assets/desain/artboard-4-copy.jpg", "judul": "Video Production", "tag": "Production Portfolio", "isCategory": true },
       { "file": "assets/desain/artboard-9.jpg", "judul": "Fixinema Podcast Series", "tag": "Production Head · YouTube Podcast", "year": "2023-2024", "desc": "30 episodes, 300K+ views" },
